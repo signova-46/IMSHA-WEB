@@ -1,0 +1,265 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Contact us | IMSHA by Ahmad{% endblock %}
+
+{% block content %}
+
+<main class="contact-page">
+
+    <!-- HERO SECTION -->
+    <section class="contact-hero">
+
+        <div class="contact-hero-image">
+            <img src="../static/picture/contact-pic.png" alt="Luxury fragrance collection">
+        </div>
+
+        <div class="contact-hero-overlay"></div>
+
+        <div class="contact-hero-content">
+
+            <span class="contact-eyebrow">WE WOULD LOVE TO HEAR FROM YOU</span>
+
+            <h1>Let's start a <span>conversation.</span></h1>
+
+            <p>
+                Whether you need assistance, have a question,
+                or simply wish to know more about our fragrances,
+                we're here for you.
+            </p>
+
+            <a href="#contact-main" class="contact-hero-link">
+                GET IN TOUCH
+                <span>↓</span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="contact-intro">
+
+        <span class="contact-section-label">PERSONAL ASSISTANCE</span>
+
+        <h2>Every detail <span>matters.</span></h2>
+
+        <p>
+            At Imsha by Ahmad, we believe that a beautiful fragrance
+            experience goes beyond the bottle. Our team is here to make
+            every interaction as thoughtful as the fragrances we create.
+        </p>
+
+    </section>
+
+
+    <!-- MAIN CONTACT SECTION -->
+    <section class="contact-main" id="contact-main">
+
+        <!-- LEFT SIDE -->
+        <div class="contact-information">
+
+            <span class="contact-section-label">CONNECT WITH US</span>
+
+            <h2>We're always<br>happy to <span>help.</span></h2>
+
+            <p class="contact-information-description">
+                Have a question about an order, need fragrance
+                recommendations, or want to discuss something else?
+                Reach out to us.
+            </p>
+
+
+            <!-- EMAIL -->
+            <div class="contact-detail">
+
+                <div class="contact-detail-icon">✉</div>
+
+                <div>
+                    <span>EMAIL US</span>
+                    <a href="mailto:imshabyahmad@gmail.com">
+                        imshabyahmad@gmail.com
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- WHATSAPP -->
+            <div class="contact-detail">
+
+                <div class="contact-detail-icon"><svg viewBox="0 0 32 32" class="whatsapp-icon" aria-hidden="true">
+                        <path
+                            d="M16 3C8.82 3 3 8.82 3 16c0 2.29.6 4.53 1.74 6.51L3 29l6.68-1.72A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm0 23.6c-2.01 0-3.98-.54-5.7-1.56l-.41-.24-3.96 1.02 1.06-3.86-.27-.42A10.55 10.55 0 0 1 5.4 16C5.4 10.16 10.16 5.4 16 5.4S26.6 10.16 26.6 16 21.84 26.6 16 26.6zm5.82-7.93c-.32-.16-1.89-.93-2.18-1.04-.29-.11-.5-.16-.71.16-.21.32-.82 1.04-1.01 1.25-.18.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.58-.95-.85-1.59-1.89-1.78-2.21-.18-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.18.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.71-1.72-.98-2.35-.26-.62-.52-.53-.71-.54h-.61c-.21 0-.56.08-.85.4-.29.32-1.11 1.09-1.11 2.65 0 1.56 1.14 3.07 1.3 3.29.16.21 2.24 3.42 5.43 4.8.76.33 1.35.52 1.81.67.76.24 1.45.21 2 .13.61-.09 1.89-.77 2.15-1.52.27-.74.27-1.38.19-1.52-.08-.13-.29-.21-.61-.37z" />
+                    </svg></div>
+
+                <div>
+                    <span>WHATSAPP ASSISTANCE</span>
+                    <a href="https://wa.me/923464702335" target="_blank" rel="noopener">
+                        Chat with our team
+                    </a>
+                </div>
+
+            </div>
+
+
+            <!-- SOCIAL MEDIA -->
+            <div class="contact-social">
+
+                <span>FOLLOW OUR JOURNEY</span>
+
+                <div class="contact-social-links">
+                    <a href="https://instagram.com/imsha_by_ahmad" aria-label="Instagram">Instagram ↗</a>
+                    <a href="https://facebook.com//p/IMSHA-by-Ahmad-61577759339574/" aria-label="Facebook">Facebook
+                        ↗</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT SIDE: CONTACT FORM -->
+        <div class="contact-form-wrapper">
+
+            <div class="contact-form-heading">
+
+                <span class="contact-section-label">SEND US A MESSAGE</span>
+
+                <h2>How can we <span>assist you?</span></h2>
+
+                <p>
+                    Complete the form below and our team will get
+                    back to you as soon as possible.
+                </p>
+
+            </div>
+
+
+            <form class="contact-form" action="#" method="post">
+
+                <div class="contact-form-row">
+
+                    <div class="contact-form-group">
+                        <label for="contact-name">YOUR NAME *</label>
+                        <input type="text" id="contact-name" name="name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="contact-form-group">
+                        <label for="contact-email">EMAIL ADDRESS *</label>
+                        <input type="email" id="contact-email" name="email" placeholder="Enter your email" required>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-form-row">
+
+                    <div class="contact-form-group">
+                        <label for="contact-phone">PHONE NUMBER</label>
+                        <input type="tel" id="contact-phone" name="phone" placeholder="+92 300 0000000">
+                    </div>
+
+                    <div class="contact-form-group">
+                        <label for="contact-subject">SUBJECT *</label>
+
+                        <select id="contact-subject" name="subject" required>
+                            <option value="" disabled selected>
+                                Select an enquiry
+                            </option>
+                            <option value="Order Inquiry">Order Inquiry</option>
+                            <option value="Product Inquiry">Product Inquiry</option>
+                            <option value="Delivery Assistance">Delivery Assistance</option>
+                            <option value="Returns and Exchanges">Returns & Exchanges</option>
+                            <option value="General Inquiry">General Inquiry</option>
+                            <option value="Other">Other</option>
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-form-group full-width">
+
+                    <label for="contact-order">ORDER NUMBER (OPTIONAL)</label>
+
+                    <input type="text" id="contact-order" name="order_number"
+                        placeholder="Enter your order number if applicable">
+
+                </div>
+
+
+                <div class="contact-form-group full-width">
+
+                    <label for="contact-message">YOUR MESSAGE *</label>
+
+                    <textarea id="contact-message" name="message" rows="6" placeholder="Tell us how we can help you..."
+                        required></textarea>
+
+                </div>
+
+
+                <button type="submit" class="contact-submit-button">
+                    SEND MESSAGE
+                    <span>↗</span>
+                </button>
+
+
+                <p class="contact-form-note">
+                    We value your privacy. Your information will only
+                    be used to respond to your enquiry.
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- WHATSAPP BANNER -->
+    <section class="contact-whatsapp">
+
+        <div class="whatsapp-content">
+
+            <span class="contact-section-label">A QUICKER WAY TO CONNECT</span>
+
+            <h2>Prefer a more <span>personal touch?</span></h2>
+
+            <p>
+                Connect with our team directly on WhatsApp
+                for assistance with your fragrance journey.
+            </p>
+
+            <a href="https://wa.me/923464702335" target="_blank" rel="noopener">
+                CHAT WITH US
+                <span>↗</span>
+            </a>
+
+        </div>
+
+        <div class="whatsapp-decoration">
+            <span>IMSHA</span>
+            <p>BY AHMAD</p>
+        </div>
+
+    </section>
+
+
+    <!-- CLOSING SECTION -->
+    <section class="contact-closing">
+
+        <span class="contact-section-label">IMSHA BY AHMAD</span>
+
+        <h2>Some connections are<br><span>worth remembering.</span></h2>
+
+        <p>
+            Thank you for being part of our fragrance journey.
+        </p>
+
+    </section>
+
+</main>
+
+{% endblock %}

@@ -1,0 +1,329 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}My Orders | Imsha by Ahmad{% endblock %}
+
+{% block content %}
+
+<main class="orders-page">
+
+    <div class="orders-container">
+
+        <!-- PAGE HEADER -->
+        <header class="orders-header">
+
+            <div class="orders-breadcrumb">
+                <a href="/">Home</a>
+                <span>/</span>
+                <a href="/account/">My Account</a>
+                <span>/</span>
+                <span>My Orders</span>
+            </div>
+
+            <p class="orders-eyebrow">YOUR PURCHASE HISTORY</p>
+
+            <div class="orders-heading-row">
+                <div>
+                    <h1>My Orders<span>.</span></h1>
+                    <p>
+                        Every order, every detail, all in one place.
+                        Explore your purchase history below.
+                    </p>
+                </div>
+
+                <a href="/collections/" class="orders-shop-link">
+                    CONTINUE SHOPPING <span>↗</span>
+                </a>
+            </div>
+
+        </header>
+
+
+        <!-- ORDER SUMMARY -->
+        <section class="orders-summary">
+
+            <div class="orders-summary-item">
+                <span>TOTAL ORDERS</span>
+                <strong>04</strong>
+            </div>
+
+            <div class="orders-summary-item">
+                <span>PROCESSING</span>
+                <strong>01</strong>
+            </div>
+
+            <div class="orders-summary-item">
+                <span>SHIPPED</span>
+                <strong>01</strong>
+            </div>
+
+            <div class="orders-summary-item">
+                <span>DELIVERED</span>
+                <strong>02</strong>
+            </div>
+
+        </section>
+
+
+        <!-- ORDER FILTERS -->
+        <section class="orders-history">
+
+            <div class="orders-history-heading">
+                <div>
+                    <p class="orders-eyebrow">YOUR COLLECTION</p>
+                    <h2>Order History</h2>
+                </div>
+
+                <span class="orders-count">04 ORDERS</span>
+            </div>
+
+            <nav class="orders-filter">
+                <a href="#" class="orders-filter-link active">All Orders <span>04</span></a>
+                <a href="#" class="orders-filter-link">Processing <span>01</span></a>
+                <a href="#" class="orders-filter-link">Shipped <span>01</span></a>
+                <a href="#" class="orders-filter-link">Delivered <span>02</span></a>
+                <a href="#" class="orders-filter-link">Cancelled <span>00</span></a>
+            </nav>
+
+
+            <!-- ORDER 1 -->
+            <article class="order-history-card">
+
+                <div class="order-card-header">
+                    <div class="order-card-reference">
+                        <span>ORDER NUMBER</span>
+                        <strong>#IMS-2026-004</strong>
+                    </div>
+
+                    <span class="order-status status-processing">
+                        PROCESSING
+                    </span>
+                </div>
+
+                <div class="order-card-content">
+
+                    <div class="order-product-image">
+                        <img src="{% static 'images/royal-oud.jpg' %}"
+                             alt="Royal Oud fragrance">
+                    </div>
+
+                    <div class="order-product-description">
+                        <p class="order-product-category">EAU DE PARFUM</p>
+                        <h3>Royal Oud</h3>
+                        <p>50ml · Quantity: 01</p>
+                    </div>
+
+                    <div class="order-card-date">
+                        <span>ORDER DATE</span>
+                        <strong>24 November 2026</strong>
+                    </div>
+
+                    <div class="order-card-total">
+                        <span>ORDER TOTAL</span>
+                        <strong>Rs. 4,500</strong>
+                    </div>
+
+                </div>
+
+                <div class="order-card-footer">
+                    <p>Your order is being carefully prepared.</p>
+
+                    <div class="order-card-actions">
+                        <a href="/track-order/" class="order-track-button">
+                            TRACK ORDER <span>→</span>
+                        </a>
+                        <a href="#" class="order-details-button">
+                            VIEW DETAILS
+                        </a>
+                    </div>
+                </div>
+
+            </article>
+
+
+            <!-- ORDER 2 -->
+            <article class="order-history-card">
+
+                <div class="order-card-header">
+                    <div class="order-card-reference">
+                        <span>ORDER NUMBER</span>
+                        <strong>#IMS-2026-003</strong>
+                    </div>
+
+                    <span class="order-status status-shipped">
+                        SHIPPED
+                    </span>
+                </div>
+
+                <div class="order-card-content">
+
+                    <div class="order-product-image">
+                        <img src="{% static 'images/rose-velvet.jpg' %}"
+                             alt="Rose Velvet fragrance">
+                    </div>
+
+                    <div class="order-product-description">
+                        <p class="order-product-category">EAU DE PARFUM</p>
+                        <h3>Rose Velvet</h3>
+                        <p>50ml · Quantity: 01</p>
+                    </div>
+
+                    <div class="order-card-date">
+                        <span>ORDER DATE</span>
+                        <strong>20 November 2026</strong>
+                    </div>
+
+                    <div class="order-card-total">
+                        <span>ORDER TOTAL</span>
+                        <strong>Rs. 3,800</strong>
+                    </div>
+
+                </div>
+
+                <div class="order-card-footer">
+                    <p>Your fragrance is on its way to you.</p>
+
+                    <div class="order-card-actions">
+                        <a href="/track-order/" class="order-track-button">
+                            TRACK ORDER <span>→</span>
+                        </a>
+                        <a href="#" class="order-details-button">
+                            VIEW DETAILS
+                        </a>
+                    </div>
+                </div>
+
+            </article>
+
+
+            <!-- ORDER 3 -->
+            <article class="order-history-card">
+
+                <div class="order-card-header">
+                    <div class="order-card-reference">
+                        <span>ORDER NUMBER</span>
+                        <strong>#IMS-2026-002</strong>
+                    </div>
+
+                    <span class="order-status status-delivered">
+                        DELIVERED
+                    </span>
+                </div>
+
+                <div class="order-card-content">
+
+                    <div class="order-product-image">
+                        <img src="{% static 'images/noir.jpg' %}"
+                             alt="Noir fragrance">
+                    </div>
+
+                    <div class="order-product-description">
+                        <p class="order-product-category">EAU DE PARFUM</p>
+                        <h3>Noir</h3>
+                        <p>50ml · Quantity: 01</p>
+                    </div>
+
+                    <div class="order-card-date">
+                        <span>ORDER DATE</span>
+                        <strong>15 November 2026</strong>
+                    </div>
+
+                    <div class="order-card-total">
+                        <span>ORDER TOTAL</span>
+                        <strong>Rs. 4,200</strong>
+                    </div>
+
+                </div>
+
+                <div class="order-card-footer">
+                    <p>Your order has been successfully delivered.</p>
+
+                    <div class="order-card-actions">
+                        <a href="#" class="order-track-button">
+                            ORDER DETAILS <span>→</span>
+                        </a>
+                        <a href="/reviews/" class="order-details-button">
+                            WRITE A REVIEW
+                        </a>
+                    </div>
+                </div>
+
+            </article>
+
+
+            <!-- ORDER 4 -->
+            <article class="order-history-card">
+
+                <div class="order-card-header">
+                    <div class="order-card-reference">
+                        <span>ORDER NUMBER</span>
+                        <strong>#IMS-2026-001</strong>
+                    </div>
+
+                    <span class="order-status status-delivered">
+                        DELIVERED
+                    </span>
+                </div>
+
+                <div class="order-card-content">
+
+                    <div class="order-product-image">
+                        <img src="{% static 'images/royal-oud.jpg' %}"
+                             alt="Royal Oud fragrance">
+                    </div>
+
+                    <div class="order-product-description">
+                        <p class="order-product-category">EAU DE PARFUM</p>
+                        <h3>Royal Oud</h3>
+                        <p>50ml · Quantity: 01</p>
+                    </div>
+
+                    <div class="order-card-date">
+                        <span>ORDER DATE</span>
+                        <strong>08 November 2026</strong>
+                    </div>
+
+                    <div class="order-card-total">
+                        <span>ORDER TOTAL</span>
+                        <strong>Rs. 4,500</strong>
+                    </div>
+
+                </div>
+
+                <div class="order-card-footer">
+                    <p>Thank you for choosing Imsha by Ahmad.</p>
+
+                    <div class="order-card-actions">
+                        <a href="#" class="order-track-button">
+                            ORDER DETAILS <span>→</span>
+                        </a>
+                        <a href="/reviews/" class="order-details-button">
+                            WRITE A REVIEW
+                        </a>
+                    </div>
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- CLOSING SECTION -->
+        <section class="orders-closing">
+
+            <div>
+                <p>THE IM SHA EXPERIENCE</p>
+                <h2>Find a fragrance<br>that feels like you.</h2>
+            </div>
+
+            <a href="/collections/">EXPLORE OUR COLLECTION ↗</a>
+
+        </section>
+
+
+    </div>
+
+</main>
+
+{% endblock %}

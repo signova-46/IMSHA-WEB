@@ -1,0 +1,334 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}IMSHA by Ahmad{% endblock %}
+
+{% block content %}
+
+<main class="tracking-page">
+
+    <!-- PAGE HERO -->
+    <section class="tracking-hero">
+
+        <p class="tracking-breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            Track Order
+        </p>
+
+        <span class="tracking-eyebrow">YOUR IMSHA EXPERIENCE</span>
+
+        <h1>Where is your <span>order?</span></h1>
+
+        <p class="tracking-hero-description">
+            Every fragrance deserves a beautiful journey.
+            Follow your order and stay updated at every step.
+        </p>
+
+    </section>
+
+
+    <!-- ORDER LOOKUP -->
+    <section class="tracking-lookup">
+
+        <div class="lookup-content">
+
+            <div class="lookup-heading">
+                <span>ORDER STATUS</span>
+                <h2>Track your delivery</h2>
+                <p>
+                    Enter your order number and email address
+                    to see the latest delivery updates.
+                </p>
+            </div>
+
+            <form class="tracking-form" action="#" method="get">
+
+                <div class="tracking-input-group">
+                    <label for="order-number">Order Number</label>
+                    <input
+                        type="text"
+                        id="order-number"
+                        name="order_number"
+                        placeholder="e.g. IMS-2026-001"
+                        required
+                    >
+                </div>
+
+                <div class="tracking-input-group">
+                    <label for="tracking-email">Email Address</label>
+                    <input
+                        type="email"
+                        id="tracking-email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="tracking-button">
+                    TRACK ORDER
+                    <span>↗</span>
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- TRACKING RESULTS - SAMPLE DATA -->
+    <section class="tracking-results">
+
+        <div class="tracking-results-header">
+
+            <div>
+                <span class="section-eyebrow">YOUR ORDER DETAILS</span>
+                <h2>Order <span>#IMS-2026-001</span></h2>
+            </div>
+
+            <div class="tracking-status">
+                <span class="status-dot"></span>
+                Processing
+            </div>
+
+        </div>
+
+
+        <!-- ORDER INFORMATION -->
+        <div class="order-information">
+
+            <div class="information-item">
+                <span>ORDER DATE</span>
+                <strong>24 November 2026</strong>
+            </div>
+
+            <div class="information-item">
+                <span>PAYMENT METHOD</span>
+                <strong>Cash on Delivery</strong>
+            </div>
+
+            <div class="information-item">
+                <span>DELIVERY METHOD</span>
+                <strong>Standard Delivery</strong>
+            </div>
+
+            <div class="information-item">
+                <span>ESTIMATED DELIVERY</span>
+                <strong>27–30 November 2026</strong>
+            </div>
+
+        </div>
+
+
+        <!-- DELIVERY TIMELINE -->
+        <div class="tracking-progress-section">
+
+            <div class="progress-heading">
+                <div>
+                    <span class="section-eyebrow">DELIVERY JOURNEY</span>
+                    <h2>Your fragrance is on its way</h2>
+                </div>
+            </div>
+
+
+            <div class="tracking-timeline">
+
+                <div class="timeline-item completed">
+
+                    <div class="timeline-indicator">
+                        <span>✓</span>
+                    </div>
+
+                    <div class="timeline-content">
+                        <h3>Order Confirmed</h3>
+                        <p>Your order has been successfully received.</p>
+                        <span class="timeline-date">24 November 2026</span>
+                    </div>
+
+                    <span class="timeline-label">COMPLETED</span>
+
+                </div>
+
+
+                <div class="timeline-item active">
+
+                    <div class="timeline-indicator">
+                        <span>02</span>
+                    </div>
+
+                    <div class="timeline-content">
+                        <h3>Processing</h3>
+                        <p>Your fragrance is being carefully prepared.</p>
+                        <span class="timeline-date">Currently in progress</span>
+                    </div>
+
+                    <span class="timeline-label">IN PROGRESS</span>
+
+                </div>
+
+
+                <div class="timeline-item">
+
+                    <div class="timeline-indicator">
+                        <span>03</span>
+                    </div>
+
+                    <div class="timeline-content">
+                        <h3>Shipped</h3>
+                        <p>Your order will be handed over to our delivery partner.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item">
+
+                    <div class="timeline-indicator">
+                        <span>04</span>
+                    </div>
+
+                    <div class="timeline-content">
+                        <h3>Out for Delivery</h3>
+                        <p>Your package will be on its way to your doorstep.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item">
+
+                    <div class="timeline-indicator">
+                        <span>05</span>
+                    </div>
+
+                    <div class="timeline-content">
+                        <h3>Delivered</h3>
+                        <p>Your fragrance has reached its destination.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ORDER SUMMARY -->
+        <div class="tracking-order-summary">
+
+            <div class="summary-heading">
+                <div>
+                    <span class="section-eyebrow">A LITTLE SOMETHING SPECIAL</span>
+                    <h2>Your order</h2>
+                </div>
+
+                <span>02 ITEMS</span>
+            </div>
+
+
+            <div class="tracking-product">
+
+                <div class="tracking-product-image">
+                    <img
+                        src="../static/picture/pic-2.png"
+                        alt="Royal Oud fragrance"
+                    >
+                </div>
+
+                <div class="tracking-product-details">
+                    <h3>Royal Oud</h3>
+                    <p>Luxury Eau de Parfum</p>
+                    <span>Quantity: 1</span>
+                </div>
+
+                <strong>Rs. 4,500</strong>
+
+            </div>
+
+
+            <div class="tracking-product">
+
+                <div class="tracking-product-image">
+                    <img
+                        src="../static/picture/pic-3.png"
+                        alt="Rose Velvet fragrance"
+                    >
+                </div>
+
+                <div class="tracking-product-details">
+                    <h3>Rose Velvet</h3>
+                    <p>Luxury Eau de Parfum</p>
+                    <span>Quantity: 1</span>
+                </div>
+
+                <strong>Rs. 3,800</strong>
+
+            </div>
+
+
+            <div class="tracking-total">
+
+                <div>
+                    <span>Subtotal</span>
+                    <strong>Rs. 8,300</strong>
+                </div>
+
+                <div>
+                    <span>Delivery</span>
+                    <strong>Rs. 250</strong>
+                </div>
+
+                <div class="final-total">
+                    <span>Total Amount</span>
+                    <strong>Rs. 8,550</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- DELIVERY ADDRESS -->
+        <div class="tracking-address">
+
+            <div>
+                <span class="section-eyebrow">DELIVERY DESTINATION</span>
+                <h2>Shipping address</h2>
+            </div>
+
+            <div class="address-details">
+                <strong>Customer Name</strong>
+                <p>House 123, Main Boulevard</p>
+                <p>Lahore, Punjab, Pakistan</p>
+                <p>Phone: 0300-0000000</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- HELP SECTION -->
+    <section class="tracking-help">
+
+        <span class="section-eyebrow">WE ARE HERE FOR YOU</span>
+
+        <h2>Need a little <span>help?</span></h2>
+
+        <p>
+            Have questions about your delivery?
+            Our team will be happy to assist you.
+        </p>
+
+        <a href="#" class="tracking-help-link">
+            CONTACT US
+            <span>↗</span>
+        </a>
+
+    </section>
+
+</main>
+
+{% endblock %}

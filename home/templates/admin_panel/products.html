@@ -1,0 +1,242 @@
+{% extends 'admin_panel/base_admin.html' %}
+
+{% block title %}Products | Imsha Admin{% endblock %}
+
+{% block content %}
+
+<section class="products-page">
+
+    <!-- Page Heading -->
+    <div class="admin-page-heading">
+        <div>
+            <p class="admin-eyebrow">INVENTORY MANAGEMENT</p>
+            <h1>Products & Inventory</h1>
+            <p class="admin-page-description">
+                Manage your fragrance collection, product details and availability.
+            </p>
+        </div>
+
+        <a href="/admin-panel/products/add/" class="admin-primary-btn">
+            + Add New Product
+        </a>
+    </div>
+
+    <!-- Summary Cards -->
+    <div class="product-summary-grid">
+
+        <div class="product-summary-card">
+            <span>Total Products</span>
+            <h2>48</h2>
+            <p>Products in your catalogue</p>
+        </div>
+
+        <div class="product-summary-card">
+            <span>Published</span>
+            <h2>36</h2>
+            <p>Visible on your website</p>
+        </div>
+
+        <div class="product-summary-card">
+            <span>Draft Products</span>
+            <h2>8</h2>
+            <p>Not yet published</p>
+        </div>
+
+        <div class="product-summary-card">
+            <span>Unavailable</span>
+            <h2>4</h2>
+            <p>Currently out of stock</p>
+        </div>
+
+    </div>
+
+    <!-- Product Management Panel -->
+    <div class="admin-panel-section">
+
+        <div class="product-toolbar">
+            <div>
+                <h2>All Products</h2>
+                <p>Manage your fragrance catalogue.</p>
+            </div>
+
+            <div class="product-search">
+                <input type="search"
+                       placeholder="Search by product name or code...">
+            </div>
+        </div>
+
+        <!-- Filters -->
+        <div class="product-filters">
+
+            <select>
+                <option>All Categories</option>
+                <option>Category One</option>
+                <option>Category Two</option>
+            </select>
+
+            <select>
+                <option>All Statuses</option>
+                <option>Published</option>
+                <option>Draft</option>
+                <option>Archived</option>
+            </select>
+
+            <select>
+                <option>All Availability</option>
+                <option>Available</option>
+                <option>Unavailable</option>
+            </select>
+
+        </div>
+
+        <!-- Products Table -->
+        <div class="admin-table-wrapper">
+
+            <table class="admin-table">
+
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Product Code</th>
+                        <th>Category</th>
+                        <th>Sizes & Prices</th>
+                        <th>Availability</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>
+                            <div class="admin-product-info">
+                                <div class="admin-product-image">IM</div>
+                                <div>
+                                    <strong>Velvet Rose</strong>
+                                    <span>Signature Collection</span>
+                                </div>
+                            </div>
+                        </td>
+
+                        <td>IM-001</td>
+                        <td>Floral</td>
+
+                        <td>
+                            <div class="product-size-list">
+                                <span>30ml — Rs. 2,500</span>
+                                <span>50ml — Rs. 3,800</span>
+                                <span>100ml — Rs. 6,500</span>
+                            </div>
+                        </td>
+
+                        <td>
+                            <span class="admin-status available">
+                                Available
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="admin-status published">
+                                Published
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="#" class="admin-edit-link">Edit</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <div class="admin-product-info">
+                                <div class="admin-product-image">IM</div>
+                                <div>
+                                    <strong>Midnight Oud</strong>
+                                    <span>Luxury Collection</span>
+                                </div>
+                            </div>
+                        </td>
+
+                        <td>IM-002</td>
+                        <td>Woody</td>
+
+                        <td>
+                            <div class="product-size-list">
+                                <span>30ml — Rs. 2,800</span>
+                                <span>50ml — Rs. 4,200</span>
+                                <span>100ml — Rs. 7,000</span>
+                            </div>
+                        </td>
+
+                        <td>
+                            <span class="admin-status unavailable">
+                                Unavailable
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="admin-status published">
+                                Published
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="#" class="admin-edit-link">Edit</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <div class="admin-product-info">
+                                <div class="admin-product-image">IM</div>
+                                <div>
+                                    <strong>Golden Aura</strong>
+                                    <span>Exclusive Collection</span>
+                                </div>
+                            </div>
+                        </td>
+
+                        <td>IM-003</td>
+                        <td>Oriental</td>
+
+                        <td>
+                            <div class="product-size-list">
+                                <span>30ml — Rs. 2,200</span>
+                                <span>50ml — Rs. 3,500</span>
+                                <span>100ml — Rs. 6,000</span>
+                            </div>
+                        </td>
+
+                        <td>
+                            <span class="admin-status available">
+                                Available
+                            </span>
+                        </td>
+
+                        <td>
+                            <span class="admin-status draft">
+                                Draft
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="#" class="admin-edit-link">Edit</a>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="product-table-footer">
+            Showing 3 sample products
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

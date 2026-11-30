@@ -1,0 +1,289 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Product Details | IMSHA by Ahmad{% endblock %}
+
+{% block content %}
+<main>
+    <main class="product-detail-page">
+
+        <!-- Breadcrumb -->
+        <div class="product-breadcrumb">
+            <a href="/">HOME</a>
+            <span>/</span>
+            <a href="/collection/">FRAGRANCES</a>
+            <span>/</span>
+            <span>ROYAL OUD</span>
+        </div>
+
+        <!-- Product Section -->
+        <section class="product-detail">
+
+            <!-- Product Gallery -->
+            <div class="product-gallery">
+
+                <div class="product-main-image">
+                    <img src="../static/picture/pic-2.png" alt="Royal Oud fragrance bottle">
+                    <span class="product-image-label">IMSHA EXCLUSIVE</span>
+                </div>
+
+                <div class="product-thumbnail-gallery">
+                    <div class="product-thumbnail active">
+                        <img src="../static/picture/pic-2.png" alt="Royal Oud front view">
+                    </div>
+
+                    <div class="product-thumbnail">
+                        <img src="../static/picture/pic-3.png" alt="Fragrance collection view">
+                    </div>
+
+                    <div class="product-thumbnail">
+                        <img src="../static/picture/pic-4.png" alt="Fragrance detail view">
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Product Information -->
+            <div class="product-information">
+
+                <span class="product-category">
+                    IMSHA by Ahmad / FOR HIM
+                </span>
+
+                <h1>Royal <em>Oud</em></h1>
+
+                <p class="product-subtitle">
+                    An expression of timeless elegance.
+                </p>
+
+                <div class="product-rating">
+                    <span>★★★★★</span>
+                    <small>Customer Reviews</small>
+                </div>
+
+                <div class="product-price">
+                    Rs. 4,500
+                </div>
+
+                <div class="product-divider"></div>
+
+                <p class="product-description">
+                    Discover the captivating character of Royal Oud.
+                    A sophisticated fragrance inspired by rich woods,
+                    warm spices and the timeless elegance of oud.
+                    Created for those who appreciate distinctive scents.
+                </p>
+
+
+                <!-- Fragrance Notes -->
+                <div class="fragrance-notes">
+
+                    <h3>FRAGRANCE NOTES</h3>
+
+                    <div class="fragrance-note-list">
+                        <div>
+                            <span>01</span>
+                            <p>Top Notes</p>
+                            <small>Warm Spices</small>
+                        </div>
+
+                        <div>
+                            <span>02</span>
+                            <p>Heart Notes</p>
+                            <small>Rose & Woods</small>
+                        </div>
+
+                        <div>
+                            <span>03</span>
+                            <p>Base Notes</p>
+                            <small>Rich Oud & Amber</small>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- Size Selection -->
+                <div class="product-size-section">
+
+                    <div class="product-option-heading">
+                        <span>SELECT SIZE</span>
+                        <span>Choose your bottle</span>
+                    </div>
+
+                    <div class="product-size-options">
+
+                        <label class="product-size-option">
+                            <input type="radio" name="size" value="30ml">
+                            <span>30 ML</span>
+                        </label>
+
+                        <label class="product-size-option active">
+                            <input type="radio" name="size" value="50ml" checked>
+                            <span>50 ML</span>
+                        </label>
+
+                        <label class="product-size-option">
+                            <input type="radio" name="size" value="100ml">
+                            <span>100 ML</span>
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Quantity and Cart -->
+                <form class="product-purchase-form" method="post" action="">
+
+                    {% csrf_token %}
+
+                    <div class="product-option-heading">
+                        <label for="product-quantity">QUANTITY</label>
+                    </div>
+
+                    <div class="product-quantity-control">
+
+                        <button type="button" class="quantity-button" aria-label="Decrease quantity">−</button>
+
+                        <input type="number" id="product-quantity" name="quantity" value="1" min="1" max="10">
+
+                        <button type="button" class="quantity-button" aria-label="Increase quantity">+</button>
+
+                    </div>
+
+                    <button type="submit" name="action" value="add_to_cart" class="product-add-cart">
+                        ADD TO CART
+                        <span>↗</span>
+                    </button>
+
+                </form>
+
+
+                <!-- Tester Ordering -->
+                <!-- Tester Box Ordering -->
+                <section class="tester-box-section">
+
+                    <div class="tester-box-heading">
+                        <span>THE IMSHA DISCOVERY EXPERIENCE</span>
+                        <h2>Discover Your <em>Signature Scent</em></h2>
+                        <p>
+                            Explore our carefully curated tester collection
+                            or create a box with fragrances of your own choice.
+                        </p>
+                    </div>
+
+                    <div class="tester-box-options">
+
+                        <!-- Predefined Tester Box -->
+                        <article class="tester-box-option">
+
+                            <span class="tester-option-number">01 / CURATED</span>
+
+                            <h3>Predefined Tester Box</h3>
+
+                            <p>
+                                Experience our handpicked selection of popular
+                                fragrances, thoughtfully brought together in one box.
+                            </p>
+
+                            <a href="#" class="tester-option-link">
+                                EXPLORE CURATED BOX <span>↗</span>
+                            </a>
+
+                        </article>
+
+
+                        <!-- Customized Tester Box -->
+                        <article class="tester-box-option">
+
+                            <span class="tester-option-number">02 / PERSONAL</span>
+
+                            <h3>Customized Tester Box</h3>
+
+                            <p>
+                                Choose your favourite fragrances and create
+                                a tester box that reflects your personal preferences.
+                            </p>
+
+                            <a href="#" class="tester-option-link">
+                                CREATE YOUR BOX <span>↗</span>
+                            </a>
+
+                        </article>
+
+                    </div>
+
+                </section>  
+
+                <!-- Additional Information -->
+                <div class="product-additional-info">
+
+                    <details>
+                        <summary>PRODUCT DESCRIPTION</summary>
+                        <p>
+                            Royal Oud is presented as a refined fragrance
+                            with a warm and sophisticated character.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>DELIVERY INFORMATION</summary>
+                        <p>
+                            Delivery information will be displayed here.
+                        </p>
+                    </details>
+
+                    <details>
+                        <summary>RETURNS & EXCHANGES</summary>
+                        <p>
+                            Please refer to the store's return policy.
+                        </p>
+                    </details>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Related Fragrances -->
+        <section class="related-fragrances">
+
+            <div class="related-fragrances-heading">
+                <span>CONTINUE EXPLORING</span>
+                <h2>Discover More <em>Fragrances</em></h2>
+            </div>
+
+            <div class="related-fragrance-grid">
+
+                <article>
+                    <img src="../static/picture/pic-3.png" alt="Rose Velvet fragrance">
+                    <h3>Rose Velvet</h3>
+                    <p>Rs. 3,800</p>
+                    <a href="#">DISCOVER ↗</a>
+                </article>
+
+                <article>
+                    <img src="../static/picture/pic-4.png" alt="Amber Noir fragrance">
+                    <h3>Amber Noir</h3>
+                    <p>Rs. 4,200</p>
+                    <a href="#">DISCOVER ↗</a>
+                </article>
+
+                <article>
+                    <img src="../static/picture/dup-2.png" alt="Royal Musk fragrance">
+                    <h3>Royal Musk</h3>
+                    <p>Rs. 3,500</p>
+                    <a href="#">DISCOVER ↗</a>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+</main>
+{% endblock %}

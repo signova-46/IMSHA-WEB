@@ -1,0 +1,148 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Track Order | IMSHA by Ahmad{% endblock %}
+
+{% block content %}
+    <main class="order-confirmation-page">
+
+        <!-- Order Success -->
+        <section class="order-success">
+
+            <div class="success-icon">
+                ✓
+            </div>
+
+            <p class="section-label">IMSHA BY AHMAD</p>
+
+            <h1>Thank You for Your Order</h1>
+
+            <p class="success-message">
+                Your order has been placed successfully.
+                We appreciate your choice and look forward
+                to delivering your fragrance.
+            </p>
+
+            <div class="order-number">
+                <span>ORDER NUMBER</span>
+                <strong>#IMH-2026-001</strong>
+            </div>
+
+        </section>
+
+
+        <!-- Order Details -->
+        <section class="confirmation-details">
+
+            <div class="confirmation-heading">
+                <h2>Order Details</h2>
+            </div>
+
+
+            <!-- Purchased Products -->
+            <div class="confirmed-products">
+
+                <div class="confirmed-product">
+
+                    <div class="confirmed-product-image">
+                        <img src="../static/picture/pic-2.png"
+                             alt="Royal Oud fragrance">
+                    </div>
+
+                    <div class="confirmed-product-info">
+                        <h3>Royal Oud</h3>
+                        <p>50ml</p>
+                        <span>Quantity: 1</span>
+                    </div>
+
+                    <strong>Rs. 4,500</strong>
+
+                </div>
+
+
+                <div class="confirmed-product">
+
+                    <div class="confirmed-product-image">
+                        <img src="../static/picture/pic-3.png"
+                             alt="Rose Velvet fragrance">
+                    </div>
+
+                    <div class="confirmed-product-info">
+                        <h3>Rose Velvet</h3>
+                        <p>50ml</p>
+                        <span>Quantity: 1</span>
+                    </div>
+
+                    <strong>Rs. 3,800</strong>
+
+                </div>
+
+            </div>
+
+
+            <!-- Price Summary -->
+            <div class="confirmation-summary">
+
+                <div>
+                    <span>Subtotal</span>
+                    <span>Rs. 8,300</span>
+                </div>
+
+                <div>
+                    <span>Delivery Charges</span>
+                    <span>Rs. 250</span>
+                </div>
+
+                <div class="confirmation-total">
+                    <strong>Total Paid / Payable</strong>
+                    <strong>Rs. 8,550</strong>
+                </div>
+
+            </div>
+
+
+            <!-- Delivery Information -->
+            <div class="delivery-information">
+
+                <div class="delivery-info-item">
+                    <h3>Delivery Address</h3>
+                    <p>Customer Name</p>
+                    <p>House / Street Address</p>
+                    <p>City, Pakistan</p>
+                    <p>Phone Number</p>
+                </div>
+
+                <div class="delivery-info-item">
+                    <h3>Payment Method</h3>
+                    <p>Cash on Delivery</p>
+                </div>
+
+                <div class="delivery-info-item">
+                    <h3>Estimated Delivery</h3>
+                    <p>Delivery estimate will appear here.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Next Actions -->
+        <section class="confirmation-actions">
+
+            <a href="/track_order/" class="track-order-btn">
+                Track Your Order
+            </a>
+
+            <a href="/collection/" class="continue-shopping-btn">
+                Continue Shopping
+            </a>
+
+        </section>
+
+        <p class="confirmation-footer">
+            Thank you for choosing IMSHA by Ahmad.
+        </p>
+
+    </main>
+{% endblock %}

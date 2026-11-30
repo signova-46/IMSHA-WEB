@@ -1,0 +1,378 @@
+{% extends 'admin_panel/base_admin.html' %}
+
+{% block title %}Add Product | Imsha Admin{% endblock %}
+
+{% block content %}
+
+<section class="add-product-page">
+
+    <!-- Page Heading -->
+    <div class="admin-page-heading">
+        <div>
+            <p class="admin-eyebrow">PRODUCT MANAGEMENT</p>
+            <h1>Add New Product</h1>
+            <p class="admin-page-description">
+                Add a fragrance or introduce a tester pack to the Imsha collection.
+            </p>
+        </div>
+
+        <a href="{% url 'admin_products' %}" class="admin-back-btn">
+            ← Back to Products
+        </a>
+    </div>
+
+    <form class="add-product-form">
+
+        <!-- 01. Product Type -->
+        <div class="product-form-section product-type-section">
+
+            <div class="form-section-heading">
+                <div>
+                    <span class="form-section-number">01</span>
+                    <h2>Product Type</h2>
+                </div>
+                <p>Choose the type of product you want to add.</p>
+            </div>
+
+            <div class="product-type-options">
+
+                <label class="product-type-option" for="product-type-fragrance">
+                    <input type="radio" id="product-type-fragrance" name="product_type" value="fragrance" checked>
+                    <span class="product-type-content">
+                        <strong>Fragrance</strong>
+                        <small>Individual fragrance with different sizes and prices.</small>
+                    </span>
+                </label>
+
+                <label class="product-type-option" for="product-type-tester">
+                    <input type="radio" id="product-type-tester" name="product_type" value="tester_pack">
+                    <span class="product-type-content">
+                        <strong>Tester Pack</strong>
+                        <small>Predefined package containing multiple fragrance testers.</small>
+                    </span>
+                </label>
+
+            </div>
+
+        </div>
+
+
+        <!-- 02. Basic Information -->
+        <div class="product-form-section">
+
+            <div class="form-section-heading">
+                <div>
+                    <span class="form-section-number">02</span>
+                    <h2>Basic Information</h2>
+                </div>
+                <p>Essential details about your product.</p>
+            </div>
+
+            <div class="admin-form-grid">
+
+                <div class="admin-form-group">
+                    <label>Product Name</label>
+                    <input type="text" placeholder="Enter product name">
+                </div>
+
+                <div class="admin-form-group">
+                    <label>Product Code</label>
+                    <input type="text" placeholder="e.g. IM-001">
+                </div>
+
+                <div class="admin-form-group full-width">
+                    <label>Product Description</label>
+                    <textarea rows="5" placeholder="Describe your product and its unique characteristics..."></textarea>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 03. Categories - Fragrance Only -->
+        <div class="product-form-section fragrance-only">
+
+            <div class="form-section-heading">
+                <div>
+                    <span class="form-section-number">03</span>
+                    <h2>Categories</h2>
+                </div>
+                <p>Choose the categories that describe this fragrance.</p>
+            </div>
+
+            <div class="admin-form-group">
+                <label>Product Categories</label>
+                <select multiple size="4">
+                    <option>Floral</option>
+                    <option>Woody</option>
+                    <option>Oriental</option>
+                    <option>Fresh</option>
+                </select>
+                <small>You can select multiple categories using Ctrl on Windows.</small>
+            </div>
+
+        </div>
+
+
+        <!-- 04. Fragrance Notes - Fragrance Only -->
+        <div class="product-form-section fragrance-only">
+
+            <div class="form-section-heading">
+                <div>
+                    <span class="form-section-number">04</span>
+                    <h2>Fragrance Notes</h2>
+                </div>
+                <p>Define the fragrance's olfactory character.</p>
+            </div>
+
+            <div class="admin-form-grid">
+
+                <div class="admin-form-group">
+                    <label>Top Notes</label>
+                    <textarea rows="3" placeholder="e.g. Bergamot, Lemon, Mandarin"></textarea>
+                </div>
+
+                <div class="admin-form-group">
+                    <label>Middle Notes</label>
+                    <textarea rows="3" placeholder="e.g. Rose, Jasmine, Lavender"></textarea>
+                </div>
+
+                <div class="admin-form-group full-width">
+                    <label>Base Notes</label>
+                    <textarea rows="3" placeholder="e.g. Vanilla, Musk, Sandalwood"></textarea>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 05. Tester Pack Details - Tester Only -->
+        <div class="product-form-section tester-only">
+
+            <div class="form-section-heading">
+                <div>
+                    <span class="form-section-number">05</span>
+                    <h2>Tester Pack Details</h2>
+                </div>
+                <p>Define the contents of your predefined tester package.</p>
+            </div>
+
+            <div class="admin-form-grid">
+
+                <div class="admin-form-group">
+                    <label>Number of Testers</label>
+                    <input type="number" min="1" placeholder="e.g. 5">
+                </div>
+
+                <div class="admin-form-group">
+                    <label>Tester Pack Price (PKR)</label>
+                    <input type="number" min="0" placeholder="Enter fixed pack price">
+                </div>
+
+                <div class="admin-form-group full-width">
+                    <label for="included-fragrances">Predefined Fragrances</label>
+
+                    <textarea id="included-fragrances" rows="4"
+                        placeholder="Enter the fragrance names included in this predefined tester box..."></textarea>
+
+                    <small>
+                        These fragrances will be included in the predefined box.
+                        Customers can alternatively create their own box using
+                        their preferred fragrances at the same fixed price.
+                    </small>
+                </div>
+
+                <div class="admin-form-group">
+                    <label>Pack Availability</label>
+                    <select>
+                        <option>Available</option>
+                        <option>Unavailable</option>
+                    </select>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 06. Product Photography -->
+        <div class="product-form-section">
+
+            <div class="form-section-heading">
+                <div>
+                    <span class="form-section-number">06</span>
+                    <h2>Product Photography</h2>
+                </div>
+                <p>Upload the visual identity of your product.</p>
+            </div>
+
+            <div class="admin-form-grid">
+
+                <div class="admin-form-group full-width">
+                    <label>Main Product Image</label>
+
+                    <div class="product-upload-area">
+                        <span class="upload-symbol">↑</span>
+                        <strong>Upload Main Image</strong>
+                        <p>Choose the primary product photograph.</p>
+                        <input type="file" accept="image/*">
+                    </div>
+                </div>
+
+                <div class="admin-form-group full-width">
+                    <label>Additional Images (Optional)</label>
+
+                    <div class="product-upload-area additional-upload">
+                        <span class="upload-symbol">+</span>
+                        <strong>Add More Images</strong>
+                        <p>Upload additional product photographs.</p>
+                        <input type="file" accept="image/*" multiple>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 07. Fragrance Sizes and Pricing -->
+        <div class="product-form-section fragrance-only">
+
+            <div class="form-section-heading">
+                <div>
+                    <span class="form-section-number">07</span>
+                    <h2>Sizes & Pricing</h2>
+                </div>
+                <p>Set individual prices and availability for each size.</p>
+            </div>
+
+            <div class="product-size-form">
+
+                <div class="size-form-header">
+                    <span>SIZE</span>
+                    <span>PRICE (PKR)</span>
+                    <span>AVAILABILITY</span>
+                </div>
+
+                <div class="size-form-row">
+                    <strong>30ml</strong>
+                    <input type="number" min="0" placeholder="Enter price">
+                    <select>
+                        <option>Available</option>
+                        <option>Unavailable</option>
+                    </select>
+                </div>
+
+                <div class="size-form-row">
+                    <strong>50ml</strong>
+                    <input type="number" min="0" placeholder="Enter price">
+                    <select>
+                        <option>Available</option>
+                        <option>Unavailable</option>
+                    </select>
+                </div>
+
+                <div class="size-form-row">
+                    <strong>100ml</strong>
+                    <input type="number" min="0" placeholder="Enter price">
+                    <select>
+                        <option>Available</option>
+                        <option>Unavailable</option>
+                    </select>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 08. Tester Pack Publishing -->
+        <div class="product-form-section tester-only">
+
+            <div class="form-section-heading">
+                <div>
+                    <span class="form-section-number">08</span>
+                    <h2>Publishing Settings</h2>
+                </div>
+                <p>Control how this tester pack appears on your website.</p>
+            </div>
+
+            <div class="admin-form-grid">
+
+                <div class="admin-form-group">
+                    <label>Product Status</label>
+                    <select>
+                        <option>Draft</option>
+                        <option>Published</option>
+                        <option>Archived</option>
+                    </select>
+                </div>
+
+                <div class="admin-form-group">
+                    <label>Featured Product</label>
+                    <select>
+                        <option>No</option>
+                        <option>Yes</option>
+                    </select>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- 08. Fragrance Publishing -->
+        <div class="product-form-section fragrance-only">
+
+            <div class="form-section-heading">
+                <div>
+                    <span class="form-section-number">08</span>
+                    <h2>Publishing Settings</h2>
+                </div>
+                <p>Control how this fragrance appears on your website.</p>
+            </div>
+
+            <div class="admin-form-grid">
+
+                <div class="admin-form-group">
+                    <label>Product Status</label>
+                    <select>
+                        <option>Draft</option>
+                        <option>Published</option>
+                        <option>Archived</option>
+                    </select>
+                </div>
+
+                <div class="admin-form-group">
+                    <label>Featured Product</label>
+                    <select>
+                        <option>No</option>
+                        <option>Yes</option>
+                    </select>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Form Actions -->
+        <div class="product-form-actions">
+
+            <a href="{% url 'admin_products' %}" class="admin-cancel-btn">
+                Cancel
+            </a>
+
+            <button type="submit" class="admin-save-btn">
+                Save Product →
+            </button>
+
+        </div>
+
+    </form>
+
+</section>
+
+{% endblock %}

@@ -1,0 +1,94 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Reset Password | Imsha by Ahmad{% endblock %}
+
+{% block content %}
+
+<main class="auth-page reset-page">
+
+    <section class="reset-visual">
+        <div class="reset-visual-overlay"></div>
+
+        <div class="reset-visual-content">
+            <p class="auth-eyebrow">IMSHA BY AHMAD</p>
+
+            <h1>
+                Every journey<br>
+                deserves a<br>
+                <em>fresh start.</em>
+            </h1>
+
+            <p>
+                Your fragrance journey is always
+                worth returning to.
+            </p>
+        </div>
+
+        <span class="auth-image-caption">
+            A SIGNATURE THAT STAYS WITH YOU
+        </span>
+    </section>
+
+
+    <section class="reset-form-side">
+        <div class="reset-form-wrapper">
+
+            <a href="/login/" class="reset-back-link">
+                <span>←</span> BACK TO SIGN IN
+            </a>
+
+            <div class="reset-heading">
+                <p class="auth-eyebrow">ACCOUNT RECOVERY</p>
+
+                <h2>Forgot your password?</h2>
+
+                <p>
+                    It happens. Enter the email address associated
+                    with your account and we'll help you get back in.
+                </p>
+            </div>
+
+
+            <form class="reset-form" method="post" action="#">
+
+                {% csrf_token %}
+
+                <div class="auth-field">
+                    <label for="reset-email">EMAIL ADDRESS</label>
+
+                    <input
+                        type="email"
+                        id="reset-email"
+                        name="email"
+                        placeholder="Enter your registered email"
+                        autocomplete="email"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="reset-submit-button">
+                    SEND RESET INSTRUCTIONS <span>↗</span>
+                </button>
+
+            </form>
+
+
+            <div class="reset-help">
+                <p>
+                    Remembered your password?
+                    <a href="/login/">Sign in instead</a>
+                </p>
+            </div>
+
+            <p class="reset-note">
+                If an account exists with this email address,
+                you will receive further instructions.
+            </p>
+
+        </div>
+    </section>
+
+</main>
+
+{% endblock %}

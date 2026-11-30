@@ -1,0 +1,196 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Personal Information | Imsha by Ahmad{% endblock %}
+{% block content %}
+
+<main class="profile-page">
+
+    <div class="profile-container">
+
+        <!-- BREADCRUMB -->
+        <div class="profile-breadcrumb">
+            <a href="/">Home</a>
+            <span>/</span>
+            <a href="/account/">My Account</a>
+            <span>/</span>
+            <span>Personal Information</span>
+        </div>
+
+
+        <!-- PAGE HEADER -->
+        <header class="profile-header">
+
+            <p class="profile-eyebrow">YOUR PERSONAL SPACE</p>
+
+            <h1>Personal Information<span>.</span></h1>
+
+            <p>
+                Your details, your account, your Imsha experience.
+                Keep your information up to date.
+            </p>
+
+        </header>
+
+
+        <div class="profile-layout">
+
+            <!-- PROFILE SIDEBAR -->
+            <aside class="profile-summary">
+
+                <div class="profile-avatar">A</div>
+
+                <p class="profile-summary-label">ACCOUNT HOLDER</p>
+
+                <h2>Ahmad</h2>
+
+                <p class="profile-summary-email">
+                    ahmad@example.com
+                </p>
+
+                <div class="profile-summary-divider"></div>
+
+                <div class="profile-summary-detail">
+                    <span>MEMBER SINCE</span>
+                    <strong>November 2026</strong>
+                </div>
+
+                <div class="profile-summary-detail">
+                    <span>ACCOUNT STATUS</span>
+                    <strong class="profile-active-status">
+                        Active
+                    </strong>
+                </div>
+
+                <a href="/account/settings/" class="profile-password-link">
+                    CHANGE PASSWORD <span>↗</span>
+                </a>
+
+            </aside>
+
+
+            <!-- PERSONAL DETAILS -->
+            <section class="profile-details">
+
+                <div class="profile-details-heading">
+                    <div>
+                        <p class="profile-eyebrow">ACCOUNT DETAILS</p>
+                        <h2>Your Information</h2>
+                    </div>
+
+                    <span class="profile-edit-label">PROFILE</span>
+                </div>
+
+
+                <form class="profile-form" action="#" method="post">
+
+                    {% csrf_token %}
+
+                    <div class="profile-field-grid">
+
+                        <div class="profile-field">
+                            <label for="profile-name">FULL NAME</label>
+                            <input
+                                type="text"
+                                id="profile-name"
+                                name="full_name"
+                                value="Ahmad"
+                                placeholder="Enter your full name"
+                                required
+                            >
+                        </div>
+
+                        <div class="profile-field">
+                            <label for="profile-email">EMAIL ADDRESS</label>
+                            <input
+                                type="email"
+                                id="profile-email"
+                                name="email"
+                                value="ahmad@example.com"
+                                placeholder="Enter your email"
+                                required
+                            >
+                        </div>
+
+                        <div class="profile-field">
+                            <label for="profile-phone">PHONE NUMBER</label>
+                            <input
+                                type="tel"
+                                id="profile-phone"
+                                name="phone"
+                                value="+92 300 1234567"
+                                placeholder="Enter your phone number"
+                            >
+                        </div>
+
+                        <div class="profile-field">
+                            <label for="profile-country">COUNTRY</label>
+                            <input
+                                type="text"
+                                id="profile-country"
+                                value="Pakistan"
+                                readonly
+                            >
+                        </div>
+
+                    </div>
+
+
+                    <div class="profile-form-note">
+                        <span>ⓘ</span>
+                        Your personal information is kept private and
+                        used to provide a better shopping experience.
+                    </div>
+
+
+                    <div class="profile-form-actions">
+
+                        <button type="reset" class="profile-reset-button">
+                            DISCARD CHANGES
+                        </button>
+
+                        <button type="submit" class="profile-save-button">
+                            SAVE CHANGES <span>→</span>
+                        </button>
+
+                    </div>
+
+                </form>
+
+
+                <!-- ACCOUNT SECURITY -->
+                <div class="profile-security">
+
+                    <div>
+                        <p class="profile-eyebrow">ACCOUNT SECURITY</p>
+                        <h3>Keep your account secure.</h3>
+                        <p>
+                            Update your password periodically to help
+                            protect your account.
+                        </p>
+                    </div>
+
+                    <a href="/account/settings/">
+                        MANAGE SECURITY ↗
+                    </a>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- CLOSING -->
+        <section class="profile-closing">
+            <p>IMSHA BY AHMAD</p>
+            <h2>Luxury is personal.</h2>
+            <span>CRAFTED WITH CHARACTER.</span>
+        </section>
+
+    </div>
+
+</main>
+
+{% endblock %}

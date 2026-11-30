@@ -1,0 +1,330 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Checkout | IMSHA by Ahmad{% endblock %}
+
+{% block content %}
+    <main class="checkout-page">
+
+        <!-- Checkout Header -->
+        <section class="checkout-header">
+
+            <p class="checkout-breadcrumb">
+                <a href="/">Home</a> /
+                <a href="/cart/">Shopping Cart</a> /
+                Checkout
+            </p>
+
+            <span class="checkout-eyebrow">
+                COMPLETE YOUR PURCHASE
+            </span>
+
+            <h1>Secure <span>Checkout</span></h1>
+
+            <p>
+                A few more details before your fragrance finds its way to you.
+            </p>
+
+        </section>
+
+
+        <!-- Checkout Content -->
+        <section class="checkout-container">
+
+            <!-- Customer Information -->
+            <div class="checkout-details">
+
+                <form action="#" method="post">
+
+                    <!-- Contact Information -->
+                    <div class="checkout-section">
+
+                        <div class="checkout-section-heading">
+                            <span>01</span>
+                            <h2>Contact Information</h2>
+                        </div>
+
+                        <div class="checkout-form-grid">
+
+                            <div class="checkout-field">
+                                <label for="full-name">Full Name</label>
+
+                                <input
+                                    type="text"
+                                    id="full-name"
+                                    name="full_name"
+                                    placeholder="Enter your full name"
+                                    required>
+                            </div>
+
+                            <div class="checkout-field">
+                                <label for="email">Email Address</label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="Enter your email"
+                                    required>
+                            </div>
+
+                            <div class="checkout-field full-width">
+                                <label for="phone">Phone Number</label>
+
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    placeholder="+92 3XX XXXXXXX"
+                                    required>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Delivery Address -->
+                    <div class="checkout-section">
+
+                        <div class="checkout-section-heading">
+                            <span>02</span>
+                            <h2>Delivery Address</h2>
+                        </div>
+
+                        <div class="checkout-form-grid">
+
+                            <div class="checkout-field full-width">
+                                <label for="address">Street Address</label>
+
+                                <input
+                                    type="text"
+                                    id="address"
+                                    name="address"
+                                    placeholder="House number, street name"
+                                    required>
+                            </div>
+
+                            <div class="checkout-field">
+                                <label for="city">City</label>
+
+                                <input
+                                    type="text"
+                                    id="city"
+                                    name="city"
+                                    placeholder="Your city"
+                                    required>
+                            </div>
+
+                            <div class="checkout-field">
+                                <label for="postal-code">Postal Code</label>
+
+                                <input
+                                    type="text"
+                                    id="postal-code"
+                                    name="postal_code"
+                                    placeholder="Postal code">
+                            </div>
+
+                            <div class="checkout-field full-width">
+                                <label for="landmark">Nearby Landmark</label>
+
+                                <input
+                                    type="text"
+                                    id="landmark"
+                                    name="landmark"
+                                    placeholder="Optional">
+                            </div>
+
+                            <div class="checkout-field full-width">
+                                <label for="order-notes">Delivery Instructions</label>
+
+                                <textarea
+                                    id="order-notes"
+                                    name="order_notes"
+                                    rows="3"
+                                    placeholder="Any special instructions for delivery?"></textarea>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Delivery Method -->
+                    <div class="checkout-section">
+
+                        <div class="checkout-section-heading">
+                            <span>03</span>
+                            <h2>Delivery Method</h2>
+                        </div>
+
+                        <div class="checkout-option">
+
+                            <label class="checkout-radio-option">
+
+                                <input
+                                    type="radio"
+                                    name="delivery"
+                                    value="standard"
+                                    checked>
+
+                                <span class="checkout-option-info">
+                                    <strong>Standard Delivery</strong>
+                                    <small>Delivered to your doorstep</small>
+                                </span>
+
+                                <span class="checkout-option-price">
+                                    Rs. 250
+                                </span>
+
+                            </label>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Payment Method -->
+                    <div class="checkout-section">
+
+                        <div class="checkout-section-heading">
+                            <span>04</span>
+                            <h2>Payment Method</h2>
+                        </div>
+
+                        <div class="checkout-option">
+
+                            <label class="checkout-radio-option">
+
+                                <input
+                                    type="radio"
+                                    name="payment"
+                                    value="cod"
+                                    checked>
+
+                                <span class="checkout-option-info">
+                                    <strong>Cash on Delivery</strong>
+                                    <small>Pay when your order arrives</small>
+                                </span>
+
+                            </label>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Place Order -->
+                    <div class="checkout-submit">
+
+                        <button type="submit" class="place-order-button">
+                            PLACE YOUR ORDER
+                            <span>↗</span>
+                        </button>
+
+                        <p>
+                            By placing your order, you agree to our
+                            Terms of Service and Privacy Policy.
+                        </p>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <!-- Order Summary -->
+            <aside class="checkout-summary">
+
+                <div class="checkout-summary-heading">
+                    <span>YOUR PURCHASE</span>
+                    <h2>Order Summary</h2>
+                </div>
+
+
+                <!-- Product 01 -->
+                <div class="checkout-product">
+
+                    <div class="checkout-product-image">
+                        <img
+                            src="../static/picture/pic-2.png"
+                            alt="Royal Oud fragrance">
+                    </div>
+
+                    <div class="checkout-product-info">
+
+                        <h3>Royal Oud</h3>
+
+                        <p>100ml</p>
+
+                        <span>Quantity: 1</span>
+
+                    </div>
+
+                    <strong>Rs. 4,500</strong>
+
+                </div>
+
+
+                <!-- Product 02 -->
+                <div class="checkout-product">
+
+                    <div class="checkout-product-image">
+                        <img
+                            src="../static/picture/pic-3.png"
+                            alt="Rose Velvet fragrance">
+                    </div>
+
+                    <div class="checkout-product-info">
+
+                        <h3>Rose Velvet</h3>
+
+                        <p>50ml</p>
+
+                        <span>Quantity: 1</span>
+
+                    </div>
+
+                    <strong>Rs. 3,800</strong>
+
+                </div>
+
+
+                <!-- Price Summary -->
+                <div class="checkout-price-summary">
+
+                    <div class="checkout-price-row">
+                        <span>Subtotal</span>
+                        <span>Rs. 8,300</span>
+                    </div>
+
+                    <div class="checkout-price-row">
+                        <span>Delivery</span>
+                        <span>Rs. 250</span>
+                    </div>
+
+                    <div class="checkout-total">
+
+                        <span>Total</span>
+
+                        <strong>Rs. 8,550</strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="checkout-security">
+                    <span>IMSHA BY AHMAD</span>
+                    <p>Thank you for choosing the art of fine fragrance.</p>
+                </div>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+{% endblock %}

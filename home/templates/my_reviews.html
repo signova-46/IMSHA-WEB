@@ -1,0 +1,267 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}My Reviews | Imsha by Ahmad{% endblock %}
+
+{% block content %}
+
+<main class="account-reviews-page">
+
+    <!-- Page Heading -->
+    <section class="reviews-heading">
+        <div class="reviews-breadcrumb">
+            <a href="/account/">My Account</a>
+            <span>/</span>
+            <span>My Reviews</span>
+        </div>
+
+        <div class="reviews-heading-content">
+            <div>
+                <p class="reviews-eyebrow">YOUR FRAGRANCE JOURNAL</p>
+                <h1>My Reviews</h1>
+                <p class="reviews-intro">
+                    Your thoughts, experiences and impressions
+                    of the fragrances you've discovered.
+                </p>
+            </div>
+
+            <a href="#write-review" class="reviews-write-button">
+                Write a Review
+                <span>↗</span>
+            </a>
+        </div>
+    </section>
+
+
+    <!-- Review Statistics -->
+    <section class="reviews-overview">
+
+        <div class="review-overview-item">
+            <span class="overview-number">04</span>
+            <span class="overview-label">Reviews Submitted</span>
+        </div>
+
+        <div class="review-overview-item">
+            <span class="overview-number">4.8</span>
+            <span class="overview-label">Average Rating</span>
+        </div>
+
+        <div class="review-overview-item">
+            <span class="overview-number">02</span>
+            <span class="overview-label">Products Reviewed</span>
+        </div>
+
+    </section>
+
+
+    <!-- Reviews Section -->
+    <section class="reviews-history">
+
+        <div class="reviews-section-heading">
+            <div>
+                <p class="reviews-eyebrow">YOUR FEEDBACK</p>
+                <h2>Review History</h2>
+            </div>
+
+            <span class="reviews-count">Showing sample reviews</span>
+        </div>
+
+
+        <!-- Review Item 1 -->
+        <article class="customer-review">
+
+            <div class="review-product-image">
+                <img src="{% static 'images/perfume-placeholder.jpg' %}"
+                     alt="Sample fragrance product">
+            </div>
+
+            <div class="review-content">
+
+                <div class="review-product-top">
+                    <div>
+                        <p class="review-product-category">EAU DE PARFUM</p>
+                        <h3>Signature Oud</h3>
+                    </div>
+
+                    <span class="verified-purchase">
+                        <span>✓</span> Verified Purchase
+                    </span>
+                </div>
+
+                <div class="review-rating-row">
+                    <span class="review-stars">★★★★★</span>
+                    <span class="review-rating-number">5.0 / 5</span>
+                    <span class="review-date">12 November 2026</span>
+                </div>
+
+                <h4>Beautiful and long-lasting fragrance</h4>
+
+                <p class="review-description">
+                    A beautifully balanced fragrance with a refined character.
+                    The scent feels elegant and distinctive, making it a
+                    wonderful addition to my collection.
+                </p>
+
+                <div class="review-actions">
+                    <a href="#write-review" class="review-edit-link">
+                        Edit Review
+                    </a>
+                    <a href="/collections/" class="review-product-link">
+                        View Product ↗
+                    </a>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- Review Item 2 -->
+        <article class="customer-review">
+
+            <div class="review-product-image">
+                <img src="{% static 'images/perfume-placeholder.jpg' %}"
+                     alt="Sample fragrance product">
+            </div>
+
+            <div class="review-content">
+
+                <div class="review-product-top">
+                    <div>
+                        <p class="review-product-category">EAU DE PARFUM</p>
+                        <h3>Rose Elixir</h3>
+                    </div>
+
+                    <span class="verified-purchase">
+                        <span>✓</span> Verified Purchase
+                    </span>
+                </div>
+
+                <div class="review-rating-row">
+                    <span class="review-stars">★★★★☆</span>
+                    <span class="review-rating-number">4.0 / 5</span>
+                    <span class="review-date">04 November 2026</span>
+                </div>
+
+                <h4>Elegant floral character</h4>
+
+                <p class="review-description">
+                    A graceful floral fragrance with a lovely presence.
+                    I particularly enjoy its soft character and the
+                    impression it leaves throughout the day.
+                </p>
+
+                <div class="review-actions">
+                    <a href="#write-review" class="review-edit-link">
+                        Edit Review
+                    </a>
+                    <a href="/collections/" class="review-product-link">
+                        View Product ↗
+                    </a>
+                </div>
+
+            </div>
+
+        </article>
+
+    </section>
+
+
+    <!-- Write a Review -->
+    <section class="write-review-section" id="write-review">
+
+        <div class="write-review-heading">
+            <p class="reviews-eyebrow">SHARE YOUR EXPERIENCE</p>
+            <h2>Write a Review</h2>
+            <p>
+                Tell us what you think about a fragrance you've purchased.
+                Your feedback helps others discover their next favourite scent.
+            </p>
+        </div>
+
+        <form class="customer-review-form" action="#" method="post">
+
+            {% csrf_token %}
+
+            <div class="review-form-field">
+                <label for="review-product">Select Product</label>
+                <select id="review-product" name="product" required>
+                    <option value="">Choose a purchased product</option>
+                    <option value="signature-oud">Signature Oud</option>
+                    <option value="rose-elixir">Rose Elixir</option>
+                </select>
+            </div>
+
+
+            <div class="review-form-field">
+                <label>Your Rating</label>
+
+                <div class="rating-selection">
+
+                    <input type="radio" id="rating-5"
+                           name="rating" value="5" required>
+                    <label for="rating-5" aria-label="5 stars">★</label>
+
+                    <input type="radio" id="rating-4"
+                           name="rating" value="4">
+                    <label for="rating-4" aria-label="4 stars">★</label>
+
+                    <input type="radio" id="rating-3"
+                           name="rating" value="3">
+                    <label for="rating-3" aria-label="3 stars">★</label>
+
+                    <input type="radio" id="rating-2"
+                           name="rating" value="2">
+                    <label for="rating-2" aria-label="2 stars">★</label>
+
+                    <input type="radio" id="rating-1"
+                           name="rating" value="1">
+                    <label for="rating-1" aria-label="1 star">★</label>
+
+                </div>
+            </div>
+
+
+            <div class="review-form-field">
+                <label for="review-title">Review Title</label>
+                <input type="text"
+                       id="review-title"
+                       name="title"
+                       placeholder="Give your review a title"
+                       required>
+            </div>
+
+
+            <div class="review-form-field">
+                <label for="review-message">Your Review</label>
+                <textarea id="review-message"
+                          name="message"
+                          rows="6"
+                          placeholder="Share your experience with this fragrance..."
+                          required></textarea>
+            </div>
+
+
+            <button type="submit" class="review-submit-button">
+                Submit Review
+                <span>↗</span>
+            </button>
+
+            <p class="review-form-note">
+                Reviews are subject to moderation before publication.
+            </p>
+
+        </form>
+
+    </section>
+
+
+    <!-- Return to Account -->
+    <div class="reviews-back-link">
+        <a href="/account/">← Back to My Account</a>
+    </div>
+
+</main>
+
+{% endblock %}

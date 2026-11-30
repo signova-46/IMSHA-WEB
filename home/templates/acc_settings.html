@@ -1,0 +1,290 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Account Settings | Imsha by Ahmad{% endblock %}
+
+{% block content %}
+
+<main class="account-settings-page">
+
+    <!-- Page Header -->
+    <section class="settings-header">
+
+        <div class="settings-breadcrumb">
+            <a href="/account/">My Account</a>
+            <span>/</span>
+            <span>Settings</span>
+        </div>
+
+        <p class="settings-eyebrow">MANAGE YOUR ACCOUNT</p>
+
+        <h1>Account Settings</h1>
+
+        <p class="settings-intro">
+            Manage your security, preferences and account information
+            from one place.
+        </p>
+
+    </section>
+
+
+    <!-- Settings Layout -->
+    <section class="settings-layout">
+
+        <!-- Settings Navigation -->
+        <aside class="settings-sidebar">
+
+            <p class="settings-sidebar-heading">ACCOUNT MANAGEMENT</p>
+
+            <a href="/account/" class="settings-nav-link">
+                <span>01</span>
+                Overview
+            </a>
+
+            <a href="/account/profile/" class="settings-nav-link">
+                <span>02</span>
+                Personal Information
+            </a>
+
+            <a href="/account/addresses/" class="settings-nav-link">
+                <span>03</span>
+                Saved Addresses
+            </a>
+
+            <a href="/account/orders/" class="settings-nav-link">
+                <span>04</span>
+                My Orders
+            </a>
+
+            <a href="/account/reviews/" class="settings-nav-link">
+                <span>05</span>
+                My Reviews
+            </a>
+
+            <a href="/account/settings/" class="settings-nav-link active">
+                <span>06</span>
+                Account Settings
+            </a>
+
+        </aside>
+
+
+        <!-- Main Settings Content -->
+        <div class="settings-main">
+
+
+            <!-- Password Section -->
+            <section class="settings-card">
+
+                <div class="settings-card-heading">
+                    <div>
+                        <p class="settings-eyebrow">ACCOUNT SECURITY</p>
+                        <h2>Change Password</h2>
+                    </div>
+
+                    <span class="settings-card-icon">01</span>
+                </div>
+
+                <p class="settings-card-description">
+                    Keep your account secure by updating your password
+                    whenever necessary.
+                </p>
+
+                <form class="settings-form" action="#" method="post">
+
+                    {% csrf_token %}
+
+                    <div class="settings-field">
+                        <label for="current-password">Current Password</label>
+                        <input
+                            type="password"
+                            id="current-password"
+                            name="current_password"
+                            placeholder="Enter current password"
+                            autocomplete="current-password"
+                            required
+                        >
+                    </div>
+
+                    <div class="settings-field">
+                        <label for="new-password">New Password</label>
+                        <input
+                            type="password"
+                            id="new-password"
+                            name="new_password"
+                            placeholder="Enter new password"
+                            autocomplete="new-password"
+                            required
+                        >
+                    </div>
+
+                    <div class="settings-field">
+                        <label for="confirm-password">Confirm New Password</label>
+                        <input
+                            type="password"
+                            id="confirm-password"
+                            name="confirm_password"
+                            placeholder="Confirm new password"
+                            autocomplete="new-password"
+                            required
+                        >
+                    </div>
+
+                    <button type="submit" class="settings-save-button">
+                        Update Password
+                        <span>↗</span>
+                    </button>
+
+                </form>
+
+            </section>
+
+
+            <!-- Communication Preferences -->
+            <section class="settings-card">
+
+                <div class="settings-card-heading">
+                    <div>
+                        <p class="settings-eyebrow">STAY CONNECTED</p>
+                        <h2>Communication Preferences</h2>
+                    </div>
+
+                    <span class="settings-card-icon">02</span>
+                </div>
+
+                <p class="settings-card-description">
+                    Choose which updates and communications you'd like
+                    to receive from Imsha by Ahmad.
+                </p>
+
+                <form class="settings-preferences-form" action="#" method="post">
+
+                    {% csrf_token %}
+
+                    <label class="settings-preference">
+                        <span class="preference-content">
+                            <strong>Order Updates</strong>
+                            <small>
+                                Receive important updates about your purchases
+                                and deliveries.
+                            </small>
+                        </span>
+
+                        <input type="checkbox" name="order_updates" checked>
+                        <span class="preference-toggle"></span>
+                    </label>
+
+
+                    <label class="settings-preference">
+                        <span class="preference-content">
+                            <strong>Promotional Emails</strong>
+                            <small>
+                                Hear about new fragrance launches and
+                                exclusive offers.
+                            </small>
+                        </span>
+
+                        <input type="checkbox" name="promotional_emails">
+                        <span class="preference-toggle"></span>
+                    </label>
+
+
+                    <label class="settings-preference">
+                        <span class="preference-content">
+                            <strong>Brand Newsletter</strong>
+                            <small>
+                                Receive occasional stories, fragrance
+                                inspiration and brand updates.
+                            </small>
+                        </span>
+
+                        <input type="checkbox" name="newsletter">
+                        <span class="preference-toggle"></span>
+                    </label>
+
+
+                    <button type="submit" class="settings-save-button">
+                        Save Preferences
+                        <span>↗</span>
+                    </button>
+
+                </form>
+
+            </section>
+
+
+            <!-- Account Management -->
+            <section class="settings-card account-management-card">
+
+                <div class="settings-card-heading">
+                    <div>
+                        <p class="settings-eyebrow">ACCOUNT CONTROL</p>
+                        <h2>Account Management</h2>
+                    </div>
+
+                    <span class="settings-card-icon">03</span>
+                </div>
+
+                <div class="account-management-option">
+
+                    <div>
+                        <h3>Sign Out</h3>
+                        <p>
+                            Securely sign out of your current account.
+                        </p>
+                    </div>
+
+                    <a href="/logout/" class="settings-secondary-button">
+                        Sign Out
+                    </a>
+
+                </div>
+
+
+                <div class="account-management-option danger-option">
+
+                    <div>
+                        <h3>Account Deletion</h3>
+                        <p>
+                            Request the permanent deletion of your account
+                            and associated personal information.
+                        </p>
+                    </div>
+
+                    <a href="mailto:support@imshabyahmad.com"
+                       class="settings-danger-button">
+                        Contact Support
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- Security Note -->
+            <div class="settings-security-note">
+                <span class="security-note-icon">✧</span>
+
+                <div>
+                    <strong>Your privacy matters.</strong>
+                    <p>
+                        Imsha by Ahmad values the privacy and security
+                        of your personal information.
+                    </p>
+                </div>
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <div class="settings-back-link">
+        <a href="/account/">← Back to My Account</a>
+    </div>
+
+</main>
+
+{% endblock %}

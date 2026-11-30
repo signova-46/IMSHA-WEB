@@ -1,0 +1,167 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Cart | IMSHA by Ahmad{% endblock %}
+
+{% block content %}
+<main class="cart-page">
+
+    <!-- Cart Header -->
+    <section class="cart-header">
+
+        <p class="cart-breadcrumb">
+            <a href="/">Home</a> / Shopping Cart
+        </p>
+
+        <h1>Your Shopping Bag</h1>
+
+        <p class="cart-subtitle">
+            Review your selected fragrances before proceeding.
+        </p>
+
+    </section>
+
+
+    <!-- Cart Content -->
+    <section class="cart-container">
+
+        <div class="cart-items">
+
+            <!-- Cart Item 01 -->
+            <article class="cart-item">
+
+                <div class="cart-product-image">
+                    <img src="../static/picture/pic-2.png" alt="Royal Oud luxury fragrance">
+                </div>
+
+                <div class="cart-product-info">
+
+                    <h2>Royal Oud</h2>
+
+                    <p class="cart-product-size">
+                        Size: 100ml
+                    </p>
+
+                    <p class="cart-product-price">
+                        Rs. 4,500
+                    </p>
+
+                    <div class="cart-item-actions">
+
+                        <form action="#" method="post">
+
+                            <label>
+                                Quantity
+
+                                <input type="number" name="quantity" value="1" min="1">
+                            </label>
+
+                            <button type="submit">
+                                Update
+                            </button>
+
+                            <button type="button">
+                                Remove
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+                <div class="cart-item-total">
+                    Rs. 4,500
+                </div>
+
+            </article>
+
+
+            <!-- Cart Item 02 -->
+            <article class="cart-item">
+
+                <div class="cart-product-image">
+                    <img src="../static/picture/pic-3.png" alt="Rose Velvet luxury fragrance">
+                </div>
+
+                <div class="cart-product-info">
+
+                    <h2>Rose Velvet</h2>
+
+                    <p class="cart-product-size">
+                        Size: 50ml
+                    </p>
+
+                    <p class="cart-product-price">
+                        Rs. 3,800
+                    </p>
+
+                    <div class="cart-item-actions">
+
+                        <form action="#" method="post">
+
+                            <label>
+                                Quantity
+
+                                <input type="number" name="quantity" value="1" min="1">
+                            </label>
+
+                            <button type="submit">
+                                Update
+                            </button>
+
+                            <button type="button">
+                                Remove
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+                <div class="cart-item-total">
+                    Rs. 3,800
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- Order Summary -->
+        <aside class="cart-summary">
+
+            <h2>Order Summary</h2>
+
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span>Rs. 8,300</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Delivery</span>
+                <span>Rs. 250</span>
+            </div>
+
+            <div class="summary-divider"></div>
+
+            <div class="summary-row summary-total">
+                <span>Total</span>
+                <span>Rs. 8,550</span>
+            </div>
+
+            <a href="/checkout/" class="checkout-button">
+                Proceed to Checkout
+            </a>
+
+            <a href="/collection/" class="continue-shopping">
+                Continue Shopping
+            </a>
+
+        </aside>
+
+    </section>
+
+</main>
+{% endblock %}

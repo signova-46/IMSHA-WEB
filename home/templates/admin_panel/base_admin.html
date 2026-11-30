@@ -1,0 +1,175 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}Admin Dashboard | Imsha by Ahmad{% endblock %}</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="{% static 'admin/admin.css' %}">
+</head>
+
+<body class="admin-body">
+
+    <div class="admin-layout">
+
+        <!-- CSS-only menu control -->
+        <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle">
+
+        <!-- Background overlay -->
+        <label for="sidebar-toggle" class="sidebar-overlay" aria-label="Close navigation menu"></label>
+
+        <!-- Sidebar -->
+        <aside class="admin-sidebar">
+
+            <div class="sidebar-mobile-header">
+                <a href="#" class="admin-brand">
+                    <span class="brand-symbol">I</span>
+
+                    <span class="brand-text">
+                        <strong>IMSHA</strong>
+                        <small>BY AHMAD</small>
+                    </span>
+                </a>
+
+                <label for="sidebar-toggle" class="sidebar-close">
+                    &times;
+                </label>
+            </div>
+
+            <div class="sidebar-divider"></div>
+
+            <p class="sidebar-heading">MAIN MENU</p>
+
+            <nav class="admin-navigation">
+
+                <a href="{% url 'admin_dashboard' %}"
+                    class="nav-item {% if request.resolver_match.url_name == 'admin_dashboard' %}active{% endif %}">
+                    <span class="nav-icon">▦</span>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="{% url 'admin_products' %}"
+                    class="nav-item {% if request.resolver_match.url_name == 'admin_products' or request.resolver_match.url_name == 'admin_add_product' %}active{% endif %}">
+                    <span class="nav-icon">◇</span>
+                    <span>Products</span>
+                </a>
+
+                <a href="{% url 'admin_categories' %}"
+                    class="nav-item {% if request.resolver_match.url_name == 'admin_categories' %}active{% endif %}">
+                    <span class="nav-icon">▤</span>
+                    <span>Categories</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">✧</span>
+                    <span>Tester Packets</span>
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">♧</span>
+                    <span>Custom Requests</span>
+                </a>
+
+                <p class="sidebar-heading sidebar-heading-spaced">
+                    STORE MANAGEMENT
+                </p>
+
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">♙</span>
+                    <span>Customers</span>
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">▱</span>
+                    <span>Orders</span>
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">%</span>
+                    <span>Discounts</span>
+                </a>
+
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">☆</span>
+                    <span>Reviews</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="sidebar-divider"></div>
+
+                <div class="admin-profile">
+                    <div class="profile-avatar">A</div>
+
+                    <div class="profile-details">
+                        <strong>Administrator</strong>
+                        <small>Store Management</small>
+                    </div>
+                </div>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Workspace -->
+        <main class="admin-main">
+
+            <header class="admin-topbar">
+
+                <div class="topbar-left">
+
+                    <!-- Hamburger menu -->
+                    <label for="sidebar-toggle" class="menu-toggle" aria-label="Open navigation menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </label>
+
+                    <div class="topbar-brand-text">
+                        <p class="topbar-label">IMSHA BY AHMAD</p>
+                        <span class="topbar-subtitle">Store Administration</span>
+                    </div>
+
+                </div>
+
+                <div class="topbar-right">
+                    <span class="admin-status">
+                        <span class="status-dot"></span>
+                        Admin Panel
+                    </span>
+                </div>
+
+            </header>
+
+
+            <section class="admin-content">
+
+                {% block content %}
+                {% endblock %}
+
+            </section>
+
+
+            <footer class="admin-footer">
+                <p>© {% now "Y" %} Imsha by Ahmad. All rights reserved.</p>
+                <span>Crafted with elegance.</span>
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,376 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}IMSHA by Ahmad{% endblock %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="hero-eyebrow">
+            THE ART OF FINE FRAGRANCE
+        </span>
+
+        <h1>
+            A Scent That
+            <span>Defines You.</span>
+        </h1>
+
+        <p>
+            Discover the art of exceptional perfumery.
+            Explore captivating fragrances crafted to
+            leave a lasting impression.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="/collection/" class="hero-btn">
+                EXPLORE COLLECTION
+                <span>↗</span>
+            </a>
+        </div>
+
+        <div class="hero-caption">
+            <span>THE SIGNATURE COLLECTION</span>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <picture>
+            <img src="{% static 'picture/pic-1.png' %}" alt="IMSHA Perfume">
+        </picture>
+
+        <div class="image-caption">
+            <span>IMSHA</span>
+            <span>BY AHMAD</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURED FRAGRANCES SECTION -->
+<section class="featured-fragrances">
+
+    <div class="featured-container">
+
+        <div class="featured-heading">
+
+            <div class="featured-heading-left">
+
+                <span class="featured-eyebrow">
+                    DISCOVER YOUR SIGNATURE
+                </span>
+
+                <h2>
+                    Featured <span>Fragrances</span>
+                </h2>
+
+            </div>
+
+            <div class="featured-heading-right">
+
+                <p>
+                    Explore our carefully curated collection of
+                    captivating fragrances, each created to express
+                    individuality and leave a lasting impression.
+                </p>
+
+                <a href="/collection/" class="featured-view-all">
+                    VIEW ALL COLLECTIONS
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Fragrance Products -->
+        <div class="fragrance-grid">
+
+
+            <!-- Product 01 -->
+            <article class="fragrance-item">
+
+                <a href="" class="fragrance-image">
+
+                    <img src="{% static 'picture/pic-2.png' %}" alt="Royal Oud luxury fragrance" loading="lazy">
+
+                    <span class="fragrance-number">01</span>
+
+                </a>
+
+                <div class="fragrance-info">
+
+                    <div class="fragrance-category">
+                        <span>FOR HIM</span>
+                        <span>EAU DE PARFUM</span>
+                    </div>
+
+                    <h3>Royal Oud</h3>
+
+                    <p>
+                        A rich and captivating blend of
+                        oud, warm woods and refined spices.
+                    </p>
+
+                    <div class="fragrance-bottom">
+
+                        <span class="fragrance-price">
+                            Rs. 4,500
+                        </span>
+
+                        <a href="/product_details/" class="fragrance-shop">
+                            DISCOVER <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- Product 02 -->
+            <article class="fragrance-item">
+
+                <a href="" class="fragrance-image">
+
+                    <img src="{% static 'picture/pic-3.png' %}" alt="Rose Velvet luxury fragrance" loading="lazy">
+
+                    <span class="fragrance-number">02</span>
+
+                </a>
+
+                <div class="fragrance-info">
+
+                    <div class="fragrance-category">
+                        <span>FOR HER</span>
+                        <span>EAU DE PARFUM</span>
+                    </div>
+
+                    <h3>Rose Velvet</h3>
+
+                    <p>
+                        A delicate floral composition with
+                        graceful rose and soft musk notes.
+                    </p>
+
+                    <div class="fragrance-bottom">
+
+                        <span class="fragrance-price">
+                            Rs. 3,800
+                        </span>
+
+                        <a href="" class="fragrance-shop">
+                            DISCOVER <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- Product 03 -->
+            <article class="fragrance-item">
+
+                <a href="" class="fragrance-image">
+
+                    <img src="{% static 'picture/pic-4.png' %}" alt="Amber Noir luxury fragrance" loading="lazy">
+
+                    <span class="fragrance-number">03</span>
+
+                </a>
+
+                <div class="fragrance-info">
+
+                    <div class="fragrance-category">
+                        <span>UNISEX</span>
+                        <span>EAU DE PARFUM</span>
+                    </div>
+
+                    <h3>Amber Noir</h3>
+
+                    <p>
+                        An alluring combination of amber,
+                        sensual woods and warm vanilla.
+                    </p>
+
+                    <div class="fragrance-bottom">
+
+                        <span class="fragrance-price">
+                            Rs. 4,200
+                        </span>
+
+                        <a href="" class="fragrance-shop">
+                            DISCOVER <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- Product 04 -->
+            <article class="fragrance-item">
+
+                <a href="" class="fragrance-image">
+
+                    <img src="{% static 'picture/dup-2.png' %}" alt="Royal Musk luxury fragrance" loading="lazy">
+
+                    <span class="fragrance-number">04</span>
+
+                </a>
+
+                <div class="fragrance-info">
+
+                    <div class="fragrance-category">
+                        <span>UNISEX</span>
+                        <span>EAU DE PARFUM</span>
+                    </div>
+
+                    <h3>Royal Musk</h3>
+
+                    <p>
+                        A sophisticated and timeless scent
+                        with clean musk and subtle woods.
+                    </p>
+
+                    <div class="fragrance-bottom">
+
+                        <span class="fragrance-price">
+                            Rs. 3,500
+                        </span>
+
+                        <a href="" class="fragrance-shop">
+                            DISCOVER <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+
+        <!-- Bottom Collection Link -->
+        <div class="featured-bottom">
+
+            <span>
+                FIND THE FRAGRANCE THAT SPEAKS TO YOU.
+            </span>
+
+            <a href="/collection/">
+                EXPLORE ALL FRAGRANCES
+                <span>↗</span>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SIGNATURE BANNER -->
+<section class="signature-banner">
+
+    <div class="signature-banner-image">
+
+        <img src="{% static 'picture/banner-pic.png' %}" alt="Discover the world of IMSHA by Ahmad" loading="lazy">
+
+    </div>
+
+    <div class="signature-banner-overlay"></div>
+
+    <div class="signature-banner-content">
+
+        <span class="signature-banner-eyebrow">
+            THE SIGNATURE OF IMISHA
+        </span>
+
+        <h2>
+            Make Every
+            <span>Moment Memorable.</span>
+        </h2>
+
+        <p>
+            Discover fragrances that express individuality,
+            inspire confidence and leave a lasting impression.
+        </p>
+
+        <a href="/collection/" class="signature-banner-button">
+            EXPLORE OUR COLLECTION
+            <span>↗</span>
+        </a>
+
+    </div>
+
+    <div class="signature-banner-bottom">
+        <span>IMSHA by Ahmad</span>
+        <span>THE ART OF FINE FRAGRANCE</span>
+    </div>
+
+</section>
+
+
+<!-- NEWSLETTER SECTION -->
+<section class="newsletter-section">
+
+    <div class="newsletter-container">
+
+        <div class="newsletter-content">
+
+            <h2 class="newsletter-title">
+                Subscribe to get Updated for New Designs
+            </h2>
+
+            <p class="newsletter-prompt">
+                Want to be our favourite one?
+
+                <label for="subs_email" class="newsletter-trigger" style="cursor: pointer;">
+                    Subscribe...
+                </label>
+            </p>
+
+            <p class="newsletter-description">
+                You should Subscribe to get updates, news,
+                annoucements and deals early from All others.
+            </p>
+
+        </div>
+
+        <div class="newsletter-form-box">
+
+            <form action="subscribe" class="newsletter-form">
+
+                <label for="subs_email" class="newsletter-label">
+                    Email
+                </label>
+
+                <input type="email" id="subs_email" class="newsletter-input" placeholder="Enter your Email">
+
+                <button>Subscribe</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

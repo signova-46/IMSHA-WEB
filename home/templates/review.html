@@ -1,0 +1,406 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Reviews | IMSHA by Ahmad{% endblock %}
+
+{% block content %}
+
+<main class="tester-page">
+
+    <!-- HERO SECTION -->
+    <section class="tester-hero">
+        <div class="tester-hero-image"></div>
+
+        <div class="tester-hero-content">
+            <p class="tester-eyebrow">THE ART OF DISCOVERY</p>
+
+            <h1>
+                Find the scent<br>
+                that feels like <em>you.</em>
+            </h1>
+
+            <p class="tester-hero-description">
+                Every fragrance tells a story. Discover yours with
+                our carefully selected fragrance testers before
+                choosing your signature scent.
+            </p>
+
+            <a href="#tester-collection" class="tester-hero-button">
+                EXPLORE TESTERS
+                <span>↗</span>
+            </a>
+        </div>
+
+        <div class="tester-hero-caption">
+            IM SHA BY AHMAD — FRAGRANCE DISCOVERY
+        </div>
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="tester-intro">
+        <div class="tester-intro-label">
+            <span>01</span>
+            <span>THE DISCOVERY EXPERIENCE</span>
+        </div>
+
+        <div class="tester-intro-content">
+            <h2>
+                A beautiful fragrance<br>
+                begins with <em>discovery.</em>
+            </h2>
+
+            <p>
+                Choosing a fragrance is personal. Our testers allow
+                you to experience each scent, explore its character
+                and discover how it becomes part of your story.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- COLLECTION HEADER -->
+    <section class="tester-collection" id="tester-collection">
+
+        <div class="tester-collection-heading">
+            <div>
+                <p class="tester-eyebrow">EXPLORE OUR FRAGRANCES</p>
+                <h2>Discover the collection</h2>
+            </div>
+
+            <p class="tester-collection-note">
+                Small experiences. Lasting impressions.
+            </p>
+        </div>
+
+
+        <!-- TESTER PRODUCTS -->
+        <div class="tester-grid">
+
+            <!-- PRODUCT 1 -->
+            <article class="tester-product">
+                <a href="#" class="tester-product-image">
+                    <span class="tester-product-number">01</span>
+
+                    <img
+                        src="{% static 'images/tester-royal-oud.jpg' %}"
+                        alt="Royal Oud fragrance tester"
+                    >
+
+                    <span class="tester-image-label">DISCOVER</span>
+                </a>
+
+                <div class="tester-product-info">
+                    <div>
+                        <p class="tester-product-category">WOODY / ORIENTAL</p>
+                        <h3>Royal Oud</h3>
+                    </div>
+
+                    <p class="tester-product-price">Rs. 450</p>
+                </div>
+
+                <p class="tester-product-description">
+                    A sophisticated composition with a deep,
+                    warm and captivating character.
+                </p>
+
+                <a href="#tester-order" class="tester-add-link">
+                    ORDER THIS TESTER <span>↗</span>
+                </a>
+            </article>
+
+
+            <!-- PRODUCT 2 -->
+            <article class="tester-product">
+                <a href="#" class="tester-product-image">
+                    <span class="tester-product-number">02</span>
+
+                    <img
+                        src="{% static 'images/tester-rose-velvet.jpg' %}"
+                        alt="Rose Velvet fragrance tester"
+                    >
+
+                    <span class="tester-image-label">DISCOVER</span>
+                </a>
+
+                <div class="tester-product-info">
+                    <div>
+                        <p class="tester-product-category">FLORAL / SOFT</p>
+                        <h3>Rose Velvet</h3>
+                    </div>
+
+                    <p class="tester-product-price">Rs. 400</p>
+                </div>
+
+                <p class="tester-product-description">
+                    An elegant floral expression with a delicate
+                    and beautifully balanced character.
+                </p>
+
+                <a href="#tester-order" class="tester-add-link">
+                    ORDER THIS TESTER <span>↗</span>
+                </a>
+            </article>
+
+
+            <!-- PRODUCT 3 -->
+            <article class="tester-product">
+                <a href="#" class="tester-product-image">
+                    <span class="tester-product-number">03</span>
+
+                    <img
+                        src="{% static 'images/tester-noir.jpg' %}"
+                        alt="Noir fragrance tester"
+                    >
+
+                    <span class="tester-image-label">DISCOVER</span>
+                </a>
+
+                <div class="tester-product-info">
+                    <div>
+                        <p class="tester-product-category">AMBER / INTENSE</p>
+                        <h3>Noir</h3>
+                    </div>
+
+                    <p class="tester-product-price">Rs. 450</p>
+                </div>
+
+                <p class="tester-product-description">
+                    A bold fragrance with a rich character
+                    and an unmistakable presence.
+                </p>
+
+                <a href="#tester-order" class="tester-add-link">
+                    ORDER THIS TESTER <span>↗</span>
+                </a>
+            </article>
+
+        </div>
+
+        <p class="tester-sample-note">
+            Sample fragrances and prices are placeholders. Replace
+            them with your actual tester products and pricing.
+        </p>
+
+    </section>
+
+
+    <!-- DISCOVERY BANNER -->
+    <section class="tester-discovery-banner">
+        <div class="tester-discovery-image"></div>
+
+        <div class="tester-discovery-content">
+            <p class="tester-eyebrow">YOUR NEXT SIGNATURE SCENT</p>
+
+            <h2>
+                Don't just choose<br>
+                a fragrance. <em>Experience it.</em>
+            </h2>
+
+            <p>
+                Take your time, explore different compositions
+                and find the fragrance that feels unmistakably yours.
+            </p>
+
+            <a href="#tester-order" class="tester-banner-link">
+                BEGIN YOUR DISCOVERY <span>↗</span>
+            </a>
+        </div>
+    </section>
+
+
+    <!-- ORDER FORM -->
+    <section class="tester-order" id="tester-order">
+
+        <div class="tester-order-heading">
+            <p class="tester-eyebrow">MAKE IT PERSONAL</p>
+            <h2>Order your testers</h2>
+            <p>
+                Choose your preferred fragrances and let us
+                bring your discovery experience to your doorstep.
+            </p>
+        </div>
+
+        <form class="tester-order-form" method="post" action="#">
+
+            {% csrf_token %}
+
+            <div class="tester-form-section">
+                <span class="tester-form-number">01</span>
+
+                <div class="tester-form-section-content">
+                    <h3>Your details</h3>
+
+                    <div class="tester-form-grid">
+
+                        <div class="tester-form-field">
+                            <label for="tester-name">FULL NAME</label>
+                            <input
+                                type="text"
+                                id="tester-name"
+                                name="full_name"
+                                placeholder="Enter your full name"
+                                required
+                            >
+                        </div>
+
+                        <div class="tester-form-field">
+                            <label for="tester-email">EMAIL ADDRESS</label>
+                            <input
+                                type="email"
+                                id="tester-email"
+                                name="email"
+                                placeholder="Enter your email"
+                                required
+                            >
+                        </div>
+
+                        <div class="tester-form-field">
+                            <label for="tester-phone">PHONE NUMBER</label>
+                            <input
+                                type="tel"
+                                id="tester-phone"
+                                name="phone"
+                                placeholder="03XX XXXXXXX"
+                                required
+                            >
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="tester-form-section">
+                <span class="tester-form-number">02</span>
+
+                <div class="tester-form-section-content">
+                    <h3>Select your fragrances</h3>
+
+                    <p class="tester-form-hint">
+                        Select the testers you would like to experience.
+                    </p>
+
+                    <div class="tester-selection-list">
+
+                        <label class="tester-selection">
+                            <input
+                                type="checkbox"
+                                name="testers"
+                                value="Royal Oud"
+                            >
+
+                            <span class="tester-selection-name">
+                                Royal Oud
+                            </span>
+
+                            <span class="tester-selection-price">
+                                Rs. 450
+                            </span>
+                        </label>
+
+                        <label class="tester-selection">
+                            <input
+                                type="checkbox"
+                                name="testers"
+                                value="Rose Velvet"
+                            >
+
+                            <span class="tester-selection-name">
+                                Rose Velvet
+                            </span>
+
+                            <span class="tester-selection-price">
+                                Rs. 400
+                            </span>
+                        </label>
+
+                        <label class="tester-selection">
+                            <input
+                                type="checkbox"
+                                name="testers"
+                                value="Noir"
+                            >
+
+                            <span class="tester-selection-name">
+                                Noir
+                            </span>
+
+                            <span class="tester-selection-price">
+                                Rs. 450
+                            </span>
+                        </label>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="tester-form-section">
+                <span class="tester-form-number">03</span>
+
+                <div class="tester-form-section-content">
+                    <h3>Delivery information</h3>
+
+                    <div class="tester-form-grid">
+
+                        <div class="tester-form-field">
+                            <label for="tester-city">CITY</label>
+                            <input
+                                type="text"
+                                id="tester-city"
+                                name="city"
+                                placeholder="Your city"
+                                required
+                            >
+                        </div>
+
+                        <div class="tester-form-field">
+                            <label for="tester-postal">POSTAL CODE</label>
+                            <input
+                                type="text"
+                                id="tester-postal"
+                                name="postal_code"
+                                placeholder="Postal code"
+                            >
+                        </div>
+
+                        <div class="tester-form-field tester-full-field">
+                            <label for="tester-address">COMPLETE ADDRESS</label>
+                            <textarea
+                                id="tester-address"
+                                name="address"
+                                rows="4"
+                                placeholder="House number, street, area..."
+                                required
+                            ></textarea>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="tester-form-submit">
+                <p>
+                    Your fragrance discovery journey starts here.
+                </p>
+
+                <button type="submit">
+                    SUBMIT TESTER ORDER <span>↗</span>
+                </button>
+            </div>
+
+        </form>
+    </section>
+
+
+    <!-- CLOSING SECTION -->
+    <section class="tester-closing">
+        <p>IMSHA BY AHMAD</p>
+        <h2>Discover what makes you <em>unforgettable.</em></h2>
+    </section>
+
+</main>
+
+{% endblock %}

@@ -1,0 +1,345 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Collection | IMSHA by Ahmad{% endblock %}
+
+{% block content %}
+    <main>
+        <div class="collection-page">
+
+            <!-- Collection Introduction -->
+            <section class="collection-intro">
+
+                <div class="collection-breadcrumb">
+                    <a href="/">HOME</a>
+                    <span>/</span>
+                    <span>FRAGRANCES</span>
+                </div>
+
+                <span class="collection-eyebrow">
+                    THE ART OF FINE FRAGRANCE
+                </span>
+
+                <h1>
+                    Discover Your
+                    <span>Signature Scent.</span>
+                </h1>
+
+                <p>
+                    Explore our carefully curated collection of fragrances,
+                    crafted to express individuality and create lasting impressions.
+                </p>
+
+                <div class="collection-intro-bottom">
+                    <span>IMSHA by Ahmad</span>
+                    <span>EXPLORE THE COLLECTION</span>
+                </div>
+
+            </section>
+
+
+            <!-- Category Navigation -->
+            <section class="collection-categories">
+
+                <div class="collection-category-heading">
+                    <span>EXPLORE BY CATEGORY</span>
+                </div>
+
+                <nav class="category-links" aria-label="Fragrance categories">
+
+                    <a href="?category=all" class="active">All Fragrances</a>
+                    <a href="?category=men">For Him</a>
+                    <a href="?category=women">For Her</a>
+                    <a href="?category=unisex">Unisex</a>
+                    <a href="?category=attars">Attars</a>
+                    <a href="?category=testers">Testers</a>
+
+                </nav>
+
+            </section>
+
+
+            <!-- Products Collection -->
+            <section class="collection-products">
+
+                <!-- Collection Heading -->
+                <div class="collection-products-heading">
+
+                    <div>
+                        <span class="collection-section-eyebrow">
+                            OUR CURATED SELECTION
+                        </span>
+
+                        <h2>
+                            All <span>Fragrances</span>
+                        </h2>
+                    </div>
+
+                    <p>
+                        Find the fragrance that reflects your personality.
+                    </p>
+
+                </div>
+
+
+                <!-- Search and Filters -->
+                <form class="collection-toolbar" method="get" action="">
+
+                    <div class="collection-search">
+
+                        <input type="search" name="q" placeholder="Search fragrances..." aria-label="Search fragrances">
+
+                        <button type="submit" aria-label="Search">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="10.8" cy="10.8" r="6.8"></circle>
+                                <path d="M16 16L21 21"></path>
+                            </svg>
+                        </button>
+
+                    </div>
+
+
+                    <div class="collection-filters">
+
+                        <label class="visually-hidden" for="gender-filter">
+                            Filter by gender
+                        </label>
+
+                        <select name="gender" id="gender-filter">
+                            <option value="">All Categories</option>
+                            <option value="men">For Him</option>
+                            <option value="women">For Her</option>
+                            <option value="unisex">Unisex</option>
+                        </select>
+
+
+                        <label class="visually-hidden" for="price-filter">
+                            Filter by price
+                        </label>
+
+                        <select name="price" id="price-filter">
+                            <option value="">All Prices</option>
+                            <option value="low">Lowest Price</option>
+                            <option value="high">Highest Price</option>
+                        </select>
+
+
+                        <label class="visually-hidden" for="sort-products">
+                            Sort products
+                        </label>
+
+                        <select name="sort" id="sort-products">
+                            <option value="featured">Featured</option>
+                            <option value="newest">Newest Arrivals</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                        </select>
+
+                        <button type="submit" class="filter-apply">
+                            APPLY
+                        </button>
+
+                    </div>
+
+                </form>
+
+
+                <!-- Product Count -->
+                <div class="collection-result-info">
+                    <span>OUR FRAGRANCE SELECTION</span>
+                    <span>04 PRODUCTS</span>
+                </div>
+
+
+                <!-- Product Grid -->
+                <div class="collection-grid">
+
+
+                    <!-- Product 01 -->
+                    <article class="collection-product">
+
+                        <a href="#" class="collection-product-image">
+
+                            <img src="../static/picture/pic-2.png" alt="Royal Oud luxury fragrance" loading="lazy">
+
+                            <span class="collection-product-number">01</span>
+
+                        </a>
+
+                        <div class="collection-product-info">
+
+                            <div class="collection-product-meta">
+                                <span>FOR HIM</span>
+                                <span>EAU DE PARFUM</span>
+                            </div>
+
+                            <h3>Royal Oud</h3>
+
+                            <p>
+                                A rich and captivating blend of oud,
+                                warm woods and refined spices.
+                            </p>
+
+                            <div class="collection-product-bottom">
+
+                                <span class="collection-product-price">
+                                    Rs. 4,500
+                                </span>
+
+                                <a href="#" class="collection-discover">
+                                    DISCOVER <span>↗</span>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Product 02 -->
+                    <article class="collection-product">
+
+                        <a href="#" class="collection-product-image">
+
+                            <img src="../static/picture/pic-3.png" alt="Rose Velvet luxury fragrance" loading="lazy">
+
+                            <span class="collection-product-number">02</span>
+
+                        </a>
+
+                        <div class="collection-product-info">
+
+                            <div class="collection-product-meta">
+                                <span>FOR HER</span>
+                                <span>EAU DE PARFUM</span>
+                            </div>
+
+                            <h3>Rose Velvet</h3>
+
+                            <p>
+                                A delicate floral composition with
+                                graceful rose and soft musk notes.
+                            </p>
+
+                            <div class="collection-product-bottom">
+
+                                <span class="collection-product-price">
+                                    Rs. 3,800
+                                </span>
+
+                                <a href="#" class="collection-discover">
+                                    DISCOVER <span>↗</span>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Product 03 -->
+                    <article class="collection-product">
+
+                        <a href="#" class="collection-product-image">
+
+                            <img src="../static/picture/pic-4.png" alt="Amber Noir luxury fragrance" loading="lazy">
+
+                            <span class="collection-product-number">03</span>
+
+                        </a>
+
+                        <div class="collection-product-info">
+
+                            <div class="collection-product-meta">
+                                <span>UNISEX</span>
+                                <span>EAU DE PARFUM</span>
+                            </div>
+
+                            <h3>Amber Noir</h3>
+
+                            <p>
+                                An alluring combination of amber,
+                                sensual woods and warm vanilla.
+                            </p>
+
+                            <div class="collection-product-bottom">
+
+                                <span class="collection-product-price">
+                                    Rs. 4,200
+                                </span>
+
+                                <a href="#" class="collection-discover">
+                                    DISCOVER <span>↗</span>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Product 04 -->
+                    <article class="collection-product">
+
+                        <a href="#" class="collection-product-image">
+
+                            <img src="../static/picture/dup-2.png" alt="Royal Musk luxury fragrance" loading="lazy">
+
+                            <span class="collection-product-number">04</span>
+
+                        </a>
+
+                        <div class="collection-product-info">
+
+                            <div class="collection-product-meta">
+                                <span>UNISEX</span>
+                                <span>EAU DE PARFUM</span>
+                            </div>
+
+                            <h3>Royal Musk</h3>
+
+                            <p>
+                                A sophisticated and timeless scent
+                                with clean musk and subtle woods.
+                            </p>
+
+                            <div class="collection-product-bottom">
+
+                                <span class="collection-product-price">
+                                    Rs. 3,500
+                                </span>
+
+                                <a href="#" class="collection-discover">
+                                    DISCOVER <span>↗</span>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+
+                <!-- Collection Bottom -->
+                <div class="collection-bottom">
+
+                    <span>
+                        THE ART OF FINDING YOUR SIGNATURE SCENT
+                    </span>
+
+                    <a href="/">
+                        BACK TO HOME <span>↗</span>
+                    </a>
+
+                </div>
+            </section>
+        </div>
+
+    </main>
+{% endblock %}

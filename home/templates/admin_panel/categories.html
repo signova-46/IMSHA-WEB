@@ -1,0 +1,203 @@
+{% extends 'admin_panel/base_admin.html' %}
+
+{% block title %}Categories | Imsha Admin{% endblock %}
+
+{% block content %}
+
+<section class="categories-page">
+
+    <!-- Page Heading -->
+    <div class="admin-page-heading">
+        <div>
+            <p class="admin-eyebrow">CATALOGUE MANAGEMENT</p>
+            <h1>Categories</h1>
+            <p class="admin-page-description">
+                Organise and manage your fragrance collections.
+            </p>
+        </div>
+
+        <a href="#" class="admin-primary-btn">
+            + Add New Category
+        </a>
+    </div>
+
+    <!-- Overview Cards -->
+    <div class="category-summary-grid">
+
+        <div class="category-summary-card">
+            <span>Total Categories</span>
+            <h2>08</h2>
+            <p>Categories in your catalogue</p>
+        </div>
+
+        <div class="category-summary-card">
+            <span>Published Categories</span>
+            <h2>06</h2>
+            <p>Visible on your website</p>
+        </div>
+
+        <div class="category-summary-card">
+            <span>Draft Categories</span>
+            <h2>02</h2>
+            <p>Awaiting publication</p>
+        </div>
+
+    </div>
+
+    <!-- Categories Listing -->
+    <div class="admin-panel-section">
+
+        <div class="category-toolbar">
+            <div>
+                <h2>All Categories</h2>
+                <p>Manage your fragrance classification.</p>
+            </div>
+
+            <div class="category-search">
+                <input type="search"
+                       placeholder="Search categories...">
+            </div>
+        </div>
+
+        <!-- Category Table -->
+        <div class="admin-table-wrapper">
+
+            <table class="admin-table">
+
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Description</th>
+                        <th>Products</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>
+                            <div class="category-info">
+                                <div class="category-image">FL</div>
+                                <strong>Floral</strong>
+                            </div>
+                        </td>
+
+                        <td>Elegant floral fragrance profiles.</td>
+                        <td>12</td>
+
+                        <td>
+                            <span class="admin-status published">
+                                Published
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="#" class="admin-edit-link">Edit</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <div class="category-info">
+                                <div class="category-image">WD</div>
+                                <strong>Woody</strong>
+                            </div>
+                        </td>
+
+                        <td>Warm and sophisticated woody notes.</td>
+                        <td>08</td>
+
+                        <td>
+                            <span class="admin-status published">
+                                Published
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="#" class="admin-edit-link">Edit</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <div class="category-info">
+                                <div class="category-image">OR</div>
+                                <strong>Oriental</strong>
+                            </div>
+                        </td>
+
+                        <td>Rich, warm and expressive fragrances.</td>
+                        <td>10</td>
+
+                        <td>
+                            <span class="admin-status published">
+                                Published
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="#" class="admin-edit-link">Edit</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <div class="category-info">
+                                <div class="category-image">FR</div>
+                                <strong>Fresh</strong>
+                            </div>
+                        </td>
+
+                        <td>Clean, refreshing fragrance profiles.</td>
+                        <td>06</td>
+
+                        <td>
+                            <span class="admin-status published">
+                                Published
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="#" class="admin-edit-link">Edit</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <div class="category-info">
+                                <div class="category-image">EX</div>
+                                <strong>Exclusive</strong>
+                            </div>
+                        </td>
+
+                        <td>A curated selection of special fragrances.</td>
+                        <td>05</td>
+
+                        <td>
+                            <span class="admin-status draft">
+                                Draft
+                            </span>
+                        </td>
+
+                        <td>
+                            <a href="#" class="admin-edit-link">Edit</a>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="category-table-footer">
+            Showing 5 sample categories
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

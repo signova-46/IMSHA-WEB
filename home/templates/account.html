@@ -1,0 +1,262 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}My Account | Imsha by Ahmad{% endblock %}
+
+{% block content %}
+
+<main class="account-page">
+
+    <div class="account-layout">
+
+        <!-- ACCOUNT SIDEBAR -->
+        <aside class="account-sidebar">
+
+            <div class="account-brand">
+                <span class="account-brand-name">IMSHA</span>
+                <span class="account-brand-subtitle">BY AHMAD</span>
+            </div>
+
+            <div class="account-user">
+                <div class="account-avatar">A</div>
+                <div>
+                    <p class="account-user-label">WELCOME BACK</p>
+                    <h2>Ahmad</h2>
+                </div>
+            </div>
+
+            <nav class="account-navigation">
+
+                <p class="account-nav-heading">MY ACCOUNT</p>
+
+                <a href="#" class="account-nav-link active">
+                    <span class="account-nav-icon">⌂</span>
+                    Dashboard
+                </a>
+
+                <a href="/account/my_orders/" class="account-nav-link">
+                    <span class="account-nav-icon">▤</span>
+                    My Orders
+                </a>
+
+                <a href="/account/profile/" class="account-nav-link">
+                    <span class="account-nav-icon">♙</span>
+                    Personal Information
+                </a>
+
+                <a href="/account/addresses/" class="account-nav-link">
+                    <span class="account-nav-icon">⌖</span>
+                    Saved Addresses
+                </a>
+
+                <a href="/account/reviews/" class="account-nav-link">
+                    <span class="account-nav-icon">☆</span>
+                    My Reviews
+                </a>
+
+                <p class="account-nav-heading account-nav-heading-secondary">
+                    PREFERENCES
+                </p>
+
+                <a href="/account/settings/" class="account-nav-link">
+                    <span class="account-nav-icon">⚙</span>
+                    Account Settings
+                </a>
+
+            </nav>
+
+            <a href="#" class="account-logout">
+                <span>↗</span>
+                Sign Out
+            </a>
+
+        </aside>
+
+
+        <!-- MAIN DASHBOARD -->
+        <section class="account-main">
+
+            <header class="account-header">
+                <div>
+                    <p class="account-eyebrow">YOUR PERSONAL SPACE</p>
+                    <h1>My Dashboard<span>.</span></h1>
+                    <p class="account-header-description">
+                        Welcome back, Ahmad. Here's an overview of your
+                        fragrance journey with us.
+                    </p>
+                </div>
+
+                <a href="/collections/" class="account-shop-link">
+                    EXPLORE COLLECTION <span>↗</span>
+                </a>
+            </header>
+
+
+            <!-- OVERVIEW CARDS -->
+            <section class="account-overview">
+
+                <div class="account-stat-card">
+                    <p class="account-stat-label">TOTAL ORDERS</p>
+                    <h2>04</h2>
+                    <span class="account-stat-note">Your purchase history</span>
+                </div>
+
+                <div class="account-stat-card account-stat-highlight">
+                    <p class="account-stat-label">IN PROGRESS</p>
+                    <h2>01</h2>
+                    <span class="account-stat-note">Orders on their way</span>
+                </div>
+
+                <div class="account-stat-card">
+                    <p class="account-stat-label">MY REVIEWS</p>
+                    <h2>02</h2>
+                    <span class="account-stat-note">Your shared experiences</span>
+                </div>
+
+            </section>
+
+
+            <!-- RECENT ORDER -->
+            <section class="account-section">
+
+                <div class="account-section-heading">
+                    <div>
+                        <p class="account-eyebrow">PURCHASE HISTORY</p>
+                        <h2>Recent Order</h2>
+                    </div>
+
+                    <a href="/account/my_orders/" class="account-text-link">
+                        VIEW ALL ORDERS <span>↗</span>
+                    </a>
+                </div>
+
+
+                <div class="account-order-card">
+
+                    <div class="account-order-top">
+                        <div>
+                            <p class="account-order-label">ORDER NUMBER</p>
+                            <h3>#IMS-2026-001</h3>
+                        </div>
+
+                        <span class="account-order-status">
+                            IN TRANSIT
+                        </span>
+                    </div>
+
+                    <div class="account-order-details">
+
+                        <div class="account-order-product">
+                            <div class="account-product-placeholder">
+                                <span>IMSHA</span>
+                            </div>
+
+                            <div>
+                                <h4>Royal Oud</h4>
+                                <p>50ml Eau de Parfum</p>
+                                <span>Quantity: 01</span>
+                            </div>
+                        </div>
+
+                        <div class="account-order-info">
+                            <p>ORDER DATE</p>
+                            <strong>18 November 2026</strong>
+                        </div>
+
+                        <div class="account-order-info">
+                            <p>TOTAL AMOUNT</p>
+                            <strong>Rs. 4,500</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="account-order-footer">
+                        <span>Your fragrance is on its way.</span>
+                        <a href="/track_order/" class="account-track-link">
+                            TRACK ORDER <span>→</span>
+                        </a>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- QUICK ACCESS -->
+            <section class="account-section account-quick-section">
+
+                <div class="account-section-heading">
+                    <div>
+                        <p class="account-eyebrow">ACCOUNT MANAGEMENT</p>
+                        <h2>Quick Access</h2>
+                    </div>
+                </div>
+
+                <div class="account-quick-grid">
+
+                    <a href="/account/profile/" class="account-quick-card">
+                        <span class="account-quick-icon">♙</span>
+                        <div>
+                            <h3>Personal Details</h3>
+                            <p>Manage your personal information.</p>
+                        </div>
+                        <span class="account-quick-arrow">↗</span>
+                    </a>
+
+                    <a href="/account/addresses/" class="account-quick-card">
+                        <span class="account-quick-icon">⌖</span>
+                        <div>
+                            <h3>Delivery Addresses</h3>
+                            <p>Manage your saved addresses.</p>
+                        </div>
+                        <span class="account-quick-arrow">↗</span>
+                    </a>
+
+                    <a href="/account/reviews/" class="account-quick-card">
+                        <span class="account-quick-icon">☆</span>
+                        <div>
+                            <h3>My Reviews</h3>
+                            <p>View your fragrance experiences.</p>
+                        </div>
+                        <span class="account-quick-arrow">↗</span>
+                    </a>
+
+                    <a href="/account/settings/" class="account-quick-card">
+                        <span class="account-quick-icon">⚙</span>
+                        <div>
+                            <h3>Account Settings</h3>
+                            <p>Manage your account preferences.</p>
+                        </div>
+                        <span class="account-quick-arrow">↗</span>
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- CLOSING EDITORIAL BANNER -->
+            <section class="account-editorial">
+
+                <div>
+                    <p>THE ART OF PERSONAL FRAGRANCE</p>
+                    <h2>Every scent tells<br>your story.</h2>
+                </div>
+
+                <a href="/collections/">DISCOVER YOUR NEXT SCENT ↗</a>
+
+            </section>
+
+            <footer class="account-footer">
+                <span>IMSHA BY AHMAD</span>
+                <span>CRAFTED WITH CHARACTER.</span>
+            </footer>
+
+        </section>
+
+    </div>
+
+</main>
+
+{% endblock %}
