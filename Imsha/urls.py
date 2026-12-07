@@ -16,7 +16,7 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from home.views import home, collection, contact, story, product_details, cart, checkout, order, tracking, reviews, login, register, reset, account, my_order, saved_address, settings, personal_information, my_reviews, admin_dashboard,admin_products,admin_add_product,admin_categories
+from home.views import home, collection, contact, story, product_details, cart, checkout, order, tracking, reviews, login, register, reset, account, my_order, saved_address, settings, personal_information, my_reviews, admin_dashboard,admin_products,admin_add_product,admin_categories,admin_custom_requests,admin_customers,admin_orders,admin_discounts,admin_reviews,admin_tester_box,admin_settings
 
 urlpatterns = [
     path('admin/', admin.site.urls),
@@ -43,4 +43,11 @@ urlpatterns = [
     path('admin-panel/products/', admin_products, name='admin_products'),
     path('admin-panel/products/add/', admin_add_product, name='admin_add_product'),
     path('admin-panel/categories/', admin_categories, name='admin_categories'),
+    path('admin-panel/custom-requests/', admin_custom_requests, name='admin_custom_requests'),
+    path('admin-panel/customers/',admin_customers, name='admin_customers'),
+    path('admin-panel/orders/',admin_orders, name='admin_orders'),
+    path('admin-panel/discounts/', admin_discounts, name='admin_discounts'),
+    path('admin-panel/reviews/',admin_reviews, name='admin_reviews'),
+    path('admin-panel/tester-box/',admin_tester_box, name='admin_tester_box'),
+    path('admin-panel/settings/',admin_settings,name='admin_settings')
 ]

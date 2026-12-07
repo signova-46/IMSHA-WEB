@@ -1,0 +1,130 @@
+
+{% extends 'admin_panel/base_admin.html' %}
+
+{% block title %}Reviews | Imsha Admin{% endblock %}
+
+{% block content %}
+
+<section class="admin-page reviews-page">
+
+    <div class="page-header">
+        <div>
+            <span class="page-eyebrow">CUSTOMER FEEDBACK</span>
+            <h1>Reviews</h1>
+            <p>Review customer feedback and manage published reviews.</p>
+        </div>
+    </div>
+
+    <!-- Review Statistics -->
+    <div class="review-stats-grid">
+
+        <div class="review-stat-card">
+            <span>Total Reviews</span>
+            <h2>384</h2>
+            <small>All submitted reviews</small>
+        </div>
+
+        <div class="review-stat-card">
+            <span>Approved</span>
+            <h2>312</h2>
+            <small>Published customer reviews</small>
+        </div>
+
+        <div class="review-stat-card">
+            <span>Pending</span>
+            <h2>48</h2>
+            <small>Awaiting moderation</small>
+        </div>
+
+        <div class="review-stat-card">
+            <span>Rejected</span>
+            <h2>24</h2>
+            <small>Reviews not approved</small>
+        </div>
+
+    </div>
+
+    <!-- Reviews Table -->
+    <div class="admin-panel-card reviews-table-card">
+
+        <div class="panel-heading">
+            <div>
+                <h2>Customer Reviews</h2>
+                <p>Manage submitted fragrance reviews</p>
+            </div>
+        </div>
+
+        <div class="admin-table-wrapper">
+
+            <table class="admin-table">
+
+                <thead>
+                    <tr>
+                        <th>Review ID</th>
+                        <th>Customer</th>
+                        <th>Fragrance</th>
+                        <th>Rating</th>
+                        <th>Review</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>#REV-001</td>
+                        <td>Ahmed Khan</td>
+                        <td>Oud Royale</td>
+                        <td class="review-rating">★★★★★</td>
+                        <td>Excellent fragrance...</td>
+                        <td>06 Dec 2026</td>
+                        <td><span class="review-status approved">Approved</span></td>
+                        <td><a href="#" class="review-view-link">View Details ↗</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>#REV-002</td>
+                        <td>Sarah Ali</td>
+                        <td>Velvet Musk</td>
+                        <td class="review-rating">★★★★☆</td>
+                        <td>Lovely and long-lasting...</td>
+                        <td>05 Dec 2026</td>
+                        <td><span class="review-status pending">Pending</span></td>
+                        <td><a href="#" class="review-view-link">View Details ↗</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>#REV-003</td>
+                        <td>Usman Malik</td>
+                        <td>Amber Essence</td>
+                        <td class="review-rating">★★★☆☆</td>
+                        <td>Good overall experience...</td>
+                        <td>04 Dec 2026</td>
+                        <td><span class="review-status rejected">Rejected</span></td>
+                        <td><a href="#" class="review-view-link">View Details ↗</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>#REV-004</td>
+                        <td>Ayesha Noor</td>
+                        <td>Rose Elixir</td>
+                        <td class="review-rating">★★★★★</td>
+                        <td>Beautiful fragrance...</td>
+                        <td>03 Dec 2026</td>
+                        <td><span class="review-status approved">Approved</span></td>
+                        <td><a href="#" class="review-view-link">View Details ↗</a></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

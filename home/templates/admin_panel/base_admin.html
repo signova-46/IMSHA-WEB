@@ -70,36 +70,41 @@
                     <span class="nav-icon">▤</span>
                     <span>Categories</span>
                 </a>
-                <a href="#" class="nav-item">
+                <a href="{% url 'admin_tester_box' %}"
+                    class="nav-item {% if request.resolver_match.url_name == 'admin_tester_box' %}active{% endif %}">
                     <span class="nav-icon">✧</span>
-                    <span>Tester Packets</span>
+                    <span>Tester Box</span>
                 </a>
 
-                <a href="#" class="nav-item">
+                <a href="{% url 'admin_custom_requests' %}"
+                    class="nav-item {% if request.resolver_match.url_name == 'admin_custom_requests' %}active{% endif %}">
                     <span class="nav-icon">♧</span>
                     <span>Custom Requests</span>
                 </a>
-
                 <p class="sidebar-heading sidebar-heading-spaced">
                     STORE MANAGEMENT
                 </p>
 
-                <a href="#" class="nav-item">
+                <a href="{% url 'admin_customers' %}"
+                    class="nav-item {% if request.resolver_match.url_name == 'admin_customers' %}active{% endif %}">
                     <span class="nav-icon">♙</span>
                     <span>Customers</span>
                 </a>
 
-                <a href="#" class="nav-item">
+                <a href="{% url 'admin_orders' %}"
+                    class="nav-item {% if request.resolver_match.url_name == 'admin_orders' %}active{% endif %}">
                     <span class="nav-icon">▱</span>
                     <span>Orders</span>
                 </a>
 
-                <a href="#" class="nav-item">
+                <a href="{% url 'admin_discounts' %}"
+                    class="nav-item {% if request.resolver_match.url_name == 'admin_discounts' %}active{% endif %}">
                     <span class="nav-icon">%</span>
                     <span>Discounts</span>
                 </a>
 
-                <a href="#" class="nav-item">
+                <a href="{% url 'admin_reviews' %}"
+                    class="nav-item {% if request.resolver_match.url_name == 'admin_reviews' %}active{% endif %}">
                     <span class="nav-icon">☆</span>
                     <span>Reviews</span>
                 </a>
@@ -109,14 +114,57 @@
             <div class="sidebar-bottom">
                 <div class="sidebar-divider"></div>
 
-                <div class="admin-profile">
-                    <div class="profile-avatar">A</div>
+                <details class="admin-profile-dropdown">
 
-                    <div class="profile-details">
-                        <strong>Administrator</strong>
-                        <small>Store Management</small>
+                    <summary class="admin-profile">
+
+                        <div class="profile-avatar">A</div>
+
+                        <div class="profile-details">
+                            <strong>Administrator</strong>
+                            <small>Store Management</small>
+                        </div>
+
+                        <span class="profile-dropdown-arrow">
+                            <svg viewBox="0 0 24 24">
+                                <path d="m7 10 5 5 5-5"></path>
+                            </svg>
+                        </span>
+
+                    </summary>
+
+                    <div class="profile-dropdown-menu">
+
+                        <div class="profile-menu-top">
+
+                            <div class="profile-menu-avatar">A</div>
+
+                            <div class="profile-menu-identity">
+                                <span>WELCOME BACK</span>
+                                <h3>Administrator</h3>
+                                <p>Store Management</p>
+                            </div>
+
+                        </div>
+
+                        <div class="profile-menu-divider"></div>
+
+                        <a href="{% url 'admin_settings' %}" class="profile-dropdown-link">
+
+                            <span class="profile-link-icon">⚙</span>
+
+                            <span class="profile-link-text">
+                                Account Settings
+                                <small>Manage your account</small>
+                            </span>
+
+                            <span class="profile-link-arrow">↗</span>
+
+                        </a>
+
                     </div>
-                </div>
+
+                </details>
             </div>
 
         </aside>
@@ -144,10 +192,73 @@
                 </div>
 
                 <div class="topbar-right">
+
+                    <details class="notification-dropdown">
+
+                        <summary class="notification-trigger" aria-label="Notifications">
+                            <span class="notification-bell">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path>
+                                    <path d="M10 21h4"></path>
+                                </svg>
+                            </span>
+                            <span class="notification-count">3</span>
+                        </summary>
+
+                        <div class="notification-panel">
+
+                            <div class="notification-header">
+                                <div>
+                                    <h3>Notifications</h3>
+                                    <p>You have 3 new notifications</p>
+                                </div>
+                                <span class="notification-label">NEW</span>
+                            </div>
+
+                            <div class="notification-list">
+
+                                <div class="notification-item">
+                                    <span class="notification-icon">▱</span>
+                                    <div>
+                                        <h4>New Order Received</h4>
+                                        <p>A customer has placed a new order.</p>
+                                        <small>Recent activity</small>
+                                    </div>
+                                </div>
+
+                                <div class="notification-item">
+                                    <span class="notification-icon">✧</span>
+                                    <div>
+                                        <h4>New Custom Request</h4>
+                                        <p>A customer submitted a tester box request.</p>
+                                        <small>Recent activity</small>
+                                    </div>
+                                </div>
+
+                                <div class="notification-item">
+                                    <span class="notification-icon">☆</span>
+                                    <div>
+                                        <h4>New Product Review</h4>
+                                        <p>A customer submitted a product review.</p>
+                                        <small>Recent activity</small>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div class="notification-footer">
+                                <span>IMSHA BY AHMAD</span>
+                            </div>
+
+                        </div>
+
+                    </details>
+
                     <span class="admin-status">
                         <span class="status-dot"></span>
                         Admin Panel
                     </span>
+
                 </div>
 
             </header>

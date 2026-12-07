@@ -1,0 +1,198 @@
+
+{% extends 'admin_panel/base_admin.html' %}
+
+{% block title %}Tester Box | Imsha Admin{% endblock %}
+
+{% block content %}
+
+<section class="admin-page tester-box-page">
+
+    <div class="page-header">
+        <div>
+            <span class="page-eyebrow">PRODUCT MANAGEMENT</span>
+            <h1>Tester Box</h1>
+            <p>Manage your predefined fragrance tester collection.</p>
+        </div>
+
+        <a href="#" class="admin-primary-btn">
+            Edit Tester Box
+        </a>
+    </div>
+
+    <!-- Tester Box Overview -->
+    <div class="tester-overview-card">
+
+        <div class="tester-overview-content">
+            <span class="tester-label">CURRENT PRODUCT</span>
+
+            <h2>Imsha Signature Tester Box</h2>
+
+            <p>
+                Discover a curated selection of fragrances from
+                the Imsha by Ahmad collection.
+            </p>
+
+            <div class="tester-product-details">
+
+                <div>
+                    <span>Number of Testers</span>
+                    <strong>5 Fragrances</strong>
+                </div>
+
+                <div>
+                    <span>Availability</span>
+                    <strong class="tester-availability available">
+                        Available
+                    </strong>
+                </div>
+
+                <div>
+                    <span>Product Type</span>
+                    <strong>Tester Box</strong>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="tester-overview-image">
+            <img
+                src="#"
+                alt="Imsha Signature Tester Box"
+            >
+        </div>
+
+    </div>
+
+    <!-- Purchase Options -->
+    <div class="tester-options-section">
+
+        <div class="panel-heading">
+            <div>
+                <h2>Customer Purchase Options</h2>
+                <p>Two ways customers can order the Tester Box</p>
+            </div>
+        </div>
+
+        <div class="tester-options-grid">
+
+            <div class="tester-option-card">
+                <span class="tester-option-number">01</span>
+                <h3>Predefined Tester Box</h3>
+
+                <p>
+                    Customers receive the fragrances selected
+                    and arranged by the admin.
+                </p>
+
+                <span class="tester-option-tag">Admin Selected</span>
+            </div>
+
+            <div class="tester-option-card">
+                <span class="tester-option-number">02</span>
+                <h3>Customized Tester Box</h3>
+
+                <p>
+                    Customers choose their preferred fragrances
+                    when placing their order.
+                </p>
+
+                <span class="tester-option-tag">Customer Selected</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Predefined Fragrances -->
+    <div class="admin-panel-card tester-fragrances-card">
+
+        <div class="panel-heading">
+            <div>
+                <h2>Predefined Fragrances</h2>
+                <p>Fragrances included in the admin-curated box</p>
+            </div>
+
+            <span class="tester-count">5 Fragrances</span>
+        </div>
+
+        <div class="admin-table-wrapper">
+
+            <table class="admin-table">
+
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Fragrance Name</th>
+                        <th>Product Code</th>
+                        <th>Availability</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>01</td>
+                        <td>Oud Royale</td>
+                        <td>IM-001</td>
+                        <td>
+                            <span class="tester-fragrance-status available">
+                                Available
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>02</td>
+                        <td>Velvet Musk</td>
+                        <td>IM-002</td>
+                        <td>
+                            <span class="tester-fragrance-status available">
+                                Available
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>03</td>
+                        <td>Amber Essence</td>
+                        <td>IM-003</td>
+                        <td>
+                            <span class="tester-fragrance-status available">
+                                Available
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>04</td>
+                        <td>Rose Elixir</td>
+                        <td>IM-004</td>
+                        <td>
+                            <span class="tester-fragrance-status unavailable">
+                                Out of Stock
+                            </span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>05</td>
+                        <td>Midnight Oud</td>
+                        <td>IM-005</td>
+                        <td>
+                            <span class="tester-fragrance-status available">
+                                Available
+                            </span>
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

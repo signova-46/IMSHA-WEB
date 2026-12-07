@@ -71,3 +71,24 @@ def admin_add_product(request):
 
 def admin_categories(request):
     return render(request, "admin_panel/categories.html")
+
+def admin_custom_requests(request):
+    return render(request, "admin_panel/custom_requests.html")
+
+def admin_customers(request):
+    return render(request, "admin_panel/customers.html")
+
+def admin_orders(request):
+    return render(request, "admin_panel/orders.html")
+
+def admin_discounts(request):
+    return render(request, "admin_panel/discounts.html")
+
+def admin_reviews(request):
+    return render(request, "admin_panel/reviews.html")
+
+def admin_tester_box(request):
+    return render(request, "admin_panel/tester_box.html")
+
+def admin_settings(request):
+    return render(request, "admin_panel/settings.html")

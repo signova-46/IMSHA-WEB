@@ -1,0 +1,119 @@
+
+{% extends 'admin_panel/base_admin.html' %}
+
+{% block title %}Customers | Imsha Admin{% endblock %}
+
+{% block content %}
+
+<section class="admin-page customers-page">
+
+    <div class="page-header">
+        <div>
+            <span class="page-eyebrow">CUSTOMER MANAGEMENT</span>
+            <h1>Customers</h1>
+            <p>Manage your registered customers and their information.</p>
+        </div>
+    </div>
+
+    <!-- Customer Statistics -->
+    <div class="customer-stats-grid">
+
+        <div class="customer-stat-card">
+            <span>Total Customers</span>
+            <h2>1,248</h2>
+            <small>All registered customers</small>
+        </div>
+
+        <div class="customer-stat-card">
+            <span>Active Customers</span>
+            <h2>1,186</h2>
+            <small>Currently active accounts</small>
+        </div>
+
+        <div class="customer-stat-card">
+            <span>New This Month</span>
+            <h2>86</h2>
+            <small>Recently registered customers</small>
+        </div>
+
+    </div>
+
+    <!-- Customer Table -->
+    <div class="admin-panel-card customers-table-card">
+
+        <div class="panel-heading">
+            <div>
+                <h2>Customer Directory</h2>
+                <p>Registered customer information</p>
+            </div>
+        </div>
+
+        <div class="admin-table-wrapper">
+
+            <table class="admin-table">
+
+                <thead>
+                    <tr>
+                        <th>Customer ID</th>
+                        <th>Customer</th>
+                        <th>Email Address</th>
+                        <th>Phone</th>
+                        <th>Joined Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>#CUS-001</td>
+                        <td>Ahmed Khan</td>
+                        <td>ahmed@example.com</td>
+                        <td>0300-1234567</td>
+                        <td>12 Nov 2026</td>
+                        <td><span class="customer-status active">Active</span></td>
+                        <td><a href="#" class="customer-view-link">View Details ↗</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>#CUS-002</td>
+                        <td>Sarah Ali</td>
+                        <td>sarah@example.com</td>
+                        <td>0312-7654321</td>
+                        <td>08 Nov 2026</td>
+                        <td><span class="customer-status active">Active</span></td>
+                        <td><a href="#" class="customer-view-link">View Details ↗</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>#CUS-003</td>
+                        <td>Usman Malik</td>
+                        <td>usman@example.com</td>
+                        <td>0333-9876543</td>
+                        <td>02 Nov 2026</td>
+                        <td><span class="customer-status inactive">Inactive</span></td>
+                        <td><a href="#" class="customer-view-link">View Details ↗</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>#CUS-004</td>
+                        <td>Ayesha Noor</td>
+                        <td>ayesha@example.com</td>
+                        <td>0345-4567890</td>
+                        <td>28 Oct 2026</td>
+                        <td><span class="customer-status active">Active</span></td>
+                        <td><a href="#" class="customer-view-link">View Details ↗</a></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

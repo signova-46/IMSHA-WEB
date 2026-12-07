@@ -1,0 +1,134 @@
+
+{% extends 'admin_panel/base_admin.html' %}
+
+{% block title %}Discounts | Imsha Admin{% endblock %}
+
+{% block content %}
+
+<section class="admin-page discounts-page">
+
+    <div class="page-header">
+        <div>
+            <span class="page-eyebrow">PROMOTIONS & OFFERS</span>
+            <h1>Discounts</h1>
+            <p>Create and manage promotional offers for your customers.</p>
+        </div>
+
+        <a href="#" class="admin-primary-btn">
+            + Create Discount
+        </a>
+    </div>
+
+    <!-- Discount Statistics -->
+    <div class="discount-stats-grid">
+
+        <div class="discount-stat-card">
+            <span>Total Discounts</span>
+            <h2>24</h2>
+            <small>All created offers</small>
+        </div>
+
+        <div class="discount-stat-card">
+            <span>Active Discounts</span>
+            <h2>12</h2>
+            <small>Currently available offers</small>
+        </div>
+
+        <div class="discount-stat-card">
+            <span>Scheduled</span>
+            <h2>5</h2>
+            <small>Upcoming offers</small>
+        </div>
+
+        <div class="discount-stat-card">
+            <span>Expired</span>
+            <h2>7</h2>
+            <small>Offers that have ended</small>
+        </div>
+
+    </div>
+
+    <!-- Discounts Table -->
+    <div class="admin-panel-card discounts-table-card">
+
+        <div class="panel-heading">
+            <div>
+                <h2>All Discounts</h2>
+                <p>Review your promotional offers</p>
+            </div>
+        </div>
+
+        <div class="admin-table-wrapper">
+
+            <table class="admin-table">
+
+                <thead>
+                    <tr>
+                        <th>Discount Name</th>
+                        <th>Discount Code</th>
+                        <th>Type</th>
+                        <th>Value</th>
+                        <th>Start Date</th>
+                        <th>End Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Winter Fragrance Offer</td>
+                        <td>WINTER20</td>
+                        <td>Percentage</td>
+                        <td>20%</td>
+                        <td>01 Dec 2026</td>
+                        <td>31 Dec 2026</td>
+                        <td><span class="discount-status active">Active</span></td>
+                        <td><a href="#" class="discount-view-link">View Details ↗</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>Welcome Offer</td>
+                        <td>WELCOME500</td>
+                        <td>Fixed Amount</td>
+                        <td>Rs. 500</td>
+                        <td>01 Dec 2026</td>
+                        <td>31 Jan 2027</td>
+                        <td><span class="discount-status active">Active</span></td>
+                        <td><a href="#" class="discount-view-link">View Details ↗</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>New Year Collection</td>
+                        <td>NEWYEAR15</td>
+                        <td>Percentage</td>
+                        <td>15%</td>
+                        <td>20 Dec 2026</td>
+                        <td>10 Jan 2027</td>
+                        <td><span class="discount-status scheduled">Scheduled</span></td>
+                        <td><a href="#" class="discount-view-link">View Details ↗</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>Summer Special</td>
+                        <td>SUMMER10</td>
+                        <td>Percentage</td>
+                        <td>10%</td>
+                        <td>01 Jun 2026</td>
+                        <td>31 Aug 2026</td>
+                        <td><span class="discount-status expired">Expired</span></td>
+                        <td><a href="#" class="discount-view-link">View Details ↗</a></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

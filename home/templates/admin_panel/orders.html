@@ -1,0 +1,141 @@
+
+{% extends 'admin_panel/base_admin.html' %}
+
+{% block title %}Orders | Imsha Admin{% endblock %}
+
+{% block content %}
+
+<section class="admin-page orders-page">
+
+    <div class="page-header">
+        <div>
+            <span class="page-eyebrow">ORDER MANAGEMENT</span>
+            <h1>Orders</h1>
+            <p>Monitor customer purchases and manage order progress.</p>
+        </div>
+    </div>
+
+    <!-- Order Statistics -->
+    <div class="order-stats-grid">
+
+        <div class="order-stat-card">
+            <span>Total Orders</span>
+            <h2>856</h2>
+            <small>All received orders</small>
+        </div>
+
+        <div class="order-stat-card">
+            <span>Pending</span>
+            <h2>42</h2>
+            <small>Awaiting confirmation</small>
+        </div>
+
+        <div class="order-stat-card">
+            <span>Processing</span>
+            <h2>68</h2>
+            <small>Currently being prepared</small>
+        </div>
+
+        <div class="order-stat-card">
+            <span>Delivered</span>
+            <h2>746</h2>
+            <small>Successfully delivered</small>
+        </div>
+
+    </div>
+
+    <!-- Orders Table -->
+    <div class="admin-panel-card orders-table-card">
+
+        <div class="panel-heading">
+            <div>
+                <h2>All Orders</h2>
+                <p>Review and manage customer purchases</p>
+            </div>
+        </div>
+
+        <div class="admin-table-wrapper">
+
+            <table class="admin-table">
+
+                <thead>
+                    <tr>
+                        <th>Order ID</th>
+                        <th>Customer</th>
+                        <th>Order Date</th>
+                        <th>Items</th>
+                        <th>Total Amount</th>
+                        <th>Payment</th>
+                        <th>Order Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>#ORD-001</td>
+                        <td>Ahmed Khan</td>
+                        <td>06 Dec 2026</td>
+                        <td>2 Items</td>
+                        <td>Rs. 8,500</td>
+                        <td><span class="payment-status paid">Paid</span></td>
+                        <td><span class="order-status delivered">Delivered</span></td>
+                        <td><a href="#" class="order-view-link">View Details ↗</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>#ORD-002</td>
+                        <td>Sarah Ali</td>
+                        <td>05 Dec 2026</td>
+                        <td>1 Item</td>
+                        <td>Rs. 4,200</td>
+                        <td><span class="payment-status pending">Pending</span></td>
+                        <td><span class="order-status pending">Pending</span></td>
+                        <td><a href="#" class="order-view-link">View Details ↗</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>#ORD-003</td>
+                        <td>Usman Malik</td>
+                        <td>04 Dec 2026</td>
+                        <td>3 Items</td>
+                        <td>Rs. 12,000</td>
+                        <td><span class="payment-status paid">Paid</span></td>
+                        <td><span class="order-status processing">Processing</span></td>
+                        <td><a href="#" class="order-view-link">View Details ↗</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>#ORD-004</td>
+                        <td>Ayesha Noor</td>
+                        <td>03 Dec 2026</td>
+                        <td>1 Item</td>
+                        <td>Rs. 3,500</td>
+                        <td><span class="payment-status paid">Paid</span></td>
+                        <td><span class="order-status shipped">Shipped</span></td>
+                        <td><a href="#" class="order-view-link">View Details ↗</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>#ORD-005</td>
+                        <td>Hassan Ahmed</td>
+                        <td>02 Dec 2026</td>
+                        <td>2 Items</td>
+                        <td>Rs. 7,800</td>
+                        <td><span class="payment-status pending">Pending</span></td>
+                        <td><span class="order-status cancelled">Cancelled</span></td>
+                        <td><a href="#" class="order-view-link">View Details ↗</a></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

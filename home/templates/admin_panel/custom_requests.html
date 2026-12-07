@@ -1,0 +1,123 @@
+
+{% extends 'admin_panel/base_admin.html' %}
+
+{% block title %}Custom Tester Requests | Imsha Admin{% endblock %}
+
+{% block content %}
+
+<section class="admin-page custom-requests-page">
+
+    <!-- Page Heading -->
+    <div class="page-header">
+        <div>
+            <span class="page-eyebrow">CUSTOMER SERVICES</span>
+            <h1>Custom Tester Requests</h1>
+            <p>Review and manage customer-selected fragrance boxes.</p>
+        </div>
+    </div>
+
+
+    <!-- Request Statistics -->
+    <div class="request-stats-grid">
+
+        <div class="request-stat-card">
+            <span>Total Requests</span>
+            <h2>48</h2>
+            <small>All received requests</small>
+        </div>
+
+        <div class="request-stat-card">
+            <span>Pending</span>
+            <h2>12</h2>
+            <small>Awaiting review</small>
+        </div>
+
+        <div class="request-stat-card">
+            <span>Approved</span>
+            <h2>28</h2>
+            <small>Accepted requests</small>
+        </div>
+
+        <div class="request-stat-card">
+            <span>Rejected</span>
+            <h2>8</h2>
+            <small>Declined requests</small>
+        </div>
+
+    </div>
+
+
+    <!-- Requests Table -->
+    <div class="admin-panel-card requests-table-card">
+
+        <div class="panel-heading">
+            <div>
+                <h2>Customer Requests</h2>
+                <p>Recently submitted customized tester boxes</p>
+            </div>
+        </div>
+
+        <div class="admin-table-wrapper">
+
+            <table class="admin-table">
+
+                <thead>
+                    <tr>
+                        <th>Request ID</th>
+                        <th>Customer</th>
+                        <th>Testers</th>
+                        <th>Request Date</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>#CTR-001</td>
+                        <td>Ahmed Khan</td>
+                        <td>5 Fragrances</td>
+                        <td>24 Nov 2026</td>
+                        <td><span class="request-status pending">Pending</span></td>
+                        <td><a href="#" class="request-view-link">View Details ↗</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>#CTR-002</td>
+                        <td>Sarah Ali</td>
+                        <td>3 Fragrances</td>
+                        <td>23 Nov 2026</td>
+                        <td><span class="request-status approved">Approved</span></td>
+                        <td><a href="#" class="request-view-link">View Details ↗</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>#CTR-003</td>
+                        <td>Usman Malik</td>
+                        <td>8 Fragrances</td>
+                        <td>22 Nov 2026</td>
+                        <td><span class="request-status rejected">Rejected</span></td>
+                        <td><a href="#" class="request-view-link">View Details ↗</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>#CTR-004</td>
+                        <td>Ayesha Noor</td>
+                        <td>5 Fragrances</td>
+                        <td>21 Nov 2026</td>
+                        <td><span class="request-status approved">Approved</span></td>
+                        <td><a href="#" class="request-view-link">View Details ↗</a></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
